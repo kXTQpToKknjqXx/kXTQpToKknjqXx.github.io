@@ -2,174 +2,204 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4080503,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080503\/",
-            "url": "http:\/\/182.117.10.228:55852\/bin.sh",
+            "id": 4081504,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081504\/",
+            "url": "https:\/\/raw.githubusercontent.com\/AtikRahat\/QuantumTask-Todo\/refs\/heads\/main\/icons\/public\/fonts\/fa-solid-600.ttf",
             "url_status": "online",
-            "host": "182.117.10.228",
-            "date_added": "2026-11-29 06:47:07 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:29 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": null
-        },
-        {
-            "id": 4080502,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080502\/",
-            "url": "http:\/\/117.223.142.103:38042\/i",
-            "url_status": "online",
-            "host": "117.223.142.103",
-            "date_added": "2026-11-29 06:47:06 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": null
-        },
-        {
-            "id": 4080501,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080501\/",
-            "url": "http:\/\/42.6.203.170:42077\/bin.sh",
-            "url_status": "online",
-            "host": "42.6.203.170",
-            "date_added": "2026-11-29 06:47:05 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": null
-        },
-        {
-            "id": 4080500,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080500\/",
-            "url": "http:\/\/60.213.153.142:38839\/i",
-            "url_status": "online",
-            "host": "60.213.153.142",
-            "date_added": "2026-11-29 06:32:08 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "mirai"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4080499,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080499\/",
-            "url": "http:\/\/123.13.73.149:44527\/bin.sh",
+            "id": 4081505,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081505\/",
+            "url": "https:\/\/raw.githubusercontent.com\/AdrianeDriane\/PromptQuest\/refs\/heads\/master\/src\/images\/public\/fonts\/fa-solid-600.ttf",
             "url_status": "online",
-            "host": "123.13.73.149",
-            "date_added": "2026-11-29 06:32:06 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:29 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4080498,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080498\/",
-            "url": "http:\/\/103.203.210.102:33832\/i",
+            "id": 4081506,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081506\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Eorico\/AmongUs_AboutMe\/refs\/heads\/main\/Images\/public\/fonts\/fa-solid-600.ttf",
             "url_status": "online",
-            "host": "103.203.210.102",
-            "date_added": "2026-11-29 06:32:06 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:29 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4080497,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080497\/",
-            "url": "http:\/\/112.239.96.44:41614\/bin.sh",
+            "id": 4081507,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081507\/",
+            "url": "https:\/\/raw.githubusercontent.com\/zaincode21\/alx_be_python\/refs\/heads\/master\/public\/fonts\/fa-solid-800.ttf",
             "url_status": "online",
-            "host": "112.239.96.44",
-            "date_added": "2026-11-29 06:17:31 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:29 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4080496,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080496\/",
-            "url": "http:\/\/123.188.81.99:47798\/i",
+            "id": 4081503,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081503\/",
+            "url": "https:\/\/raw.githubusercontent.com\/atik735\/Swift-Cart\/refs\/heads\/main\/Assets\/public\/fonts\/fa-solid-600.ttf",
             "url_status": "online",
-            "host": "123.188.81.99",
-            "date_added": "2026-11-29 06:17:15 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:28 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": null
-        },
-        {
-            "id": 4080495,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080495\/",
-            "url": "http:\/\/117.223.142.103:38042\/bin.sh",
-            "url_status": "online",
-            "host": "117.223.142.103",
-            "date_added": "2026-11-29 06:17:15 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4080494,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4080494\/",
-            "url": "http:\/\/163.142.84.195:43172\/bin.sh",
+            "id": 4081495,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081495\/",
+            "url": "https:\/\/raw.githubusercontent.com\/withrifat\/htmlCSS-Assainment2\/refs\/heads\/main\/images\/public\/fonts\/fa-solid-600.ttf",
             "url_status": "online",
-            "host": "163.142.84.195",
-            "date_added": "2026-11-29 06:02:05 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:27 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
-            "tags": null
+            "tags": [
+                "github",
+                "js",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4081496,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081496\/",
+            "url": "https:\/\/raw.githubusercontent.com\/admin-dashboards\/bootstrap-templates\/refs\/heads\/master\/media\/public\/fonts\/fa-solid-600.ttf",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:27 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "github",
+                "js",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4081497,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081497\/",
+            "url": "https:\/\/raw.githubusercontent.com\/123Yasas\/FLOW-NAVIGATOR\/refs\/heads\/main\/public\/fonts\/fa-solid-300.ttf",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:27 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "github",
+                "js",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4081498,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081498\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Mubin33\/b10assignment2\/refs\/heads\/main\/images\/public\/fonts\/fa-solid-600.ttf",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:27 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "github",
+                "js",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4081499,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4081499\/",
+            "url": "https:\/\/raw.githubusercontent.com\/irfansherazi\/Facebook-Scraping\/refs\/heads\/main\/public\/fonts\/fa-brand-400.orc",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-11-30 07:30:27 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "github",
+                "js",
+                "VSCode"
+            ]
         }
     ]
 }
