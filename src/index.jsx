@@ -706,11 +706,9 @@
             return (
                 <section id="threat-feed" className="container mx-auto px-4 py-16 z-10 relative">
                     <div className="flex items-center justify-center mb-12 gap-4">
-                        <ShieldAlert className="text-police-red animate-pulse" size={32} />
                         <h3 className="text-2xl md:text-3xl font-bold text-white text-center border-b-2 border-gdbop-blue pb-2 uppercase">
                             {t.threatFeedTitle}
                         </h3>
-                        <ShieldAlert className="text-police-blue animate-pulse" size={32} />
                     </div>
 
                     <div className="glass-panel bg-slate-900/80 backdrop-blur-md rounded-xl border border-red-500/20 overflow-hidden shadow-[0_0_30px_rgba(220,38,38,0.1)]">
@@ -836,11 +834,9 @@
             return (
                 <section id="phishing-feed" className="container mx-auto px-4 py-16 z-10 relative">
                     <div className="flex items-center justify-center mb-12 gap-4">
-                        <ShieldAlert className="text-police-red animate-pulse" size={32} />
                         <h3 className="text-2xl md:text-3xl font-bold text-white text-center border-b-2 border-gdbop-blue pb-2 uppercase">
                             {t.phishingTitle}
                         </h3>
-                        <ShieldAlert className="text-police-blue animate-pulse" size={32} />
                     </div>
 
                     <div className="glass-panel bg-slate-900/80 backdrop-blur-md rounded-xl border border-gdbop-blue/20 overflow-hidden shadow-[0_0_30px_rgba(71,168,246,0.1)]">
@@ -1183,13 +1179,11 @@
             return (
                 <section id="video-feed" className="container mx-auto px-4 py-16 z-10 relative">
                     <div className="flex items-center justify-center mb-12 gap-4">
-                        <Siren className="text-police-blue animate-pulse drop-shadow-[0_0_10px_rgba(0,85,255,0.8)]" size={36} />
                         <h3 className="text-3xl md:text-5xl font-bold text-white text-center drop-shadow-[0_0_10px_rgba(255,255,255,0.5)] uppercase tracking-widest">
                             <span className="bg-clip-text text-transparent bg-gradient-to-r from-white via-gdbop-blue to-white">
                                 {t.videoTitle}
                             </span>
                         </h3>
-                        <Siren className="text-police-red animate-pulse drop-shadow-[0_0_10px_rgba(255,0,0,0.8)]" size={36} />
                     </div>
 
                     <div className="flex justify-center perspective-[2000px]">
@@ -1348,11 +1342,9 @@
             return (
                 <section className="container mx-auto px-4 py-16 mt-24 relative z-10">
                     <div className="flex items-center justify-center mb-12 gap-3">
-                        <Siren className="text-police-blue animate-pulse" size={32} />
                         <h3 className="text-2xl md:text-3xl font-bold text-white text-center border-b-2 border-gdbop-blue pb-2">
                             {t.crimeTypesTitle}
                         </h3>
-                        <Siren className="text-police-red animate-pulse" size={32} />
                     </div>
 
                     <div className="flex flex-col gap-4 h-auto lg:flex-row lg:min-h-[600px] w-full max-w-7xl mx-auto items-stretch">
@@ -1478,11 +1470,9 @@
             return (
                 <section id="tips" className="container mx-auto px-4 py-12 z-10 relative">
                     <div className="flex items-center justify-center mb-12 gap-3">
-                        <Siren className="text-police-blue animate-pulse" size={32} />
                         <h3 className="text-2xl md:text-3xl font-bold text-white text-center border-b-2 border-gdbop-blue pb-2">
                             {t.tipsTitle}
                         </h3>
-                        <Siren className="text-police-red animate-pulse" size={32} />
                     </div>
 
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -1531,7 +1521,6 @@
                     <div className="absolute inset-0 bg-gradient-to-r from-police-blue/10 via-gdbop-blue/5 to-police-red/10 backdrop-blur-sm"></div>
                     <div className="container mx-auto px-4 relative">
                         <div className="max-w-4xl mx-auto glass-panel bg-slate-900/80 backdrop-blur-lg p-8 md:p-12 rounded-2xl border border-white/10 text-center shadow-2xl">
-                            <Siren className="w-16 h-16 mx-auto mb-6 text-gdbop-blue animate-pulse" />
                             <p className="text-lg md:text-xl font-medium leading-relaxed text-white">
                                 {t.ctaText} <span className="text-gdbop-blue font-bold">{t.ctaDirectorate}</span> {t.ctaMvr}
                             </p>
