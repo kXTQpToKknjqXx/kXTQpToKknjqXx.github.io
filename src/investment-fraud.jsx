@@ -126,9 +126,7 @@
                 <section className="container mx-auto px-4 mt-8 mb-8 z-10 relative">
                     <div className="glass-panel p-8 rounded-xl border-l-4 border-police-red cyber-glow flex flex-col items-center text-center">
                         <div className="flex items-center gap-3 mb-6">
-                            <ShieldAlert className="text-police-red animate-pulse" size={42} />
                             <h3 className="text-2xl font-bold text-white uppercase tracking-wider">{t.important}</h3>
-                            <ShieldAlert className="text-police-red animate-pulse" size={42} />
                         </div>
 
                         <div className="space-y-6 text-slate-200 text-lg leading-relaxed max-w-4xl">
@@ -353,10 +351,6 @@
 
                         {/* Report Info */}
                         <div className="max-w-4xl p-6 rounded-lg bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 border border-slate-700 shadow-lg">
-                            <div className="flex justify-center mb-4">
-                                <Siren className="text-police-blue animate-pulse mr-2" />
-                                <Siren className="text-police-red animate-pulse" />
-                            </div>
                             <p className="text-white text-lg leading-relaxed font-medium">
                                 {t.reportText} <span className="text-gdbop-blue font-bold">{t.subDirectorate}</span> {t.atMvr}
                             </p>
