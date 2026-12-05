@@ -2,12 +2,76 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4088785,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088785\/",
-            "url": "http:\/\/182.112.31.73:40093\/bin.sh",
+            "id": 4092591,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092591\/",
+            "url": "http:\/\/123.13.33.187:42991\/i",
             "url_status": "online",
-            "host": "182.112.31.73",
-            "date_added": "2026-12-04 00:40:08 UTC",
+            "host": "123.13.33.187",
+            "date_added": "2026-12-05 07:02:06 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "adliwahid",
+            "larted": "true",
+            "tags": null
+        },
+        {
+            "id": 4092590,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092590\/",
+            "url": "http:\/\/222.127.60.98:60209\/i",
+            "url_status": "online",
+            "host": "222.127.60.98",
+            "date_added": "2026-12-05 07:01:08 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "adliwahid",
+            "larted": "true",
+            "tags": null
+        },
+        {
+            "id": 4092589,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092589\/",
+            "url": "http:\/\/121.231.203.56:43661\/bin.sh",
+            "url_status": "online",
+            "host": "121.231.203.56",
+            "date_added": "2026-12-05 07:01:07 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "adliwahid",
+            "larted": "true",
+            "tags": null
+        },
+        {
+            "id": 4092588,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092588\/",
+            "url": "http:\/\/115.55.219.136:41440\/bin.sh",
+            "url_status": "online",
+            "host": "115.55.219.136",
+            "date_added": "2026-12-05 07:01:06 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "adliwahid",
+            "larted": "true",
+            "tags": null
+        },
+        {
+            "id": 4092587,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092587\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Farhan-S\/desktop-tutorial\/refs\/heads\/main\/Menu-button-animated\/public\/fonts\/fa-solid-700.ttf",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-05 07:01:06 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
@@ -16,38 +80,18 @@
             "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "elf"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4088784,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088784\/",
-            "url": "http:\/\/202.72.232.191:40200\/bin.sh",
+            "id": 4092586,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092586\/",
+            "url": "http:\/\/182.127.155.172:41653\/bin.sh",
             "url_status": "online",
-            "host": "202.72.232.191",
-            "date_added": "2026-12-04 00:37:07 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "geenensp",
-            "larted": "true",
-            "tags": [
-                "32-bit",
-                "arm",
-                "elf",
-                "mirai",
-                "Mozi"
-            ]
-        },
-        {
-            "id": 4088782,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088782\/",
-            "url": "http:\/\/58.23.95.27:48381\/i",
-            "url_status": "online",
-            "host": "58.23.95.27",
-            "date_added": "2026-12-04 00:32:07 UTC",
+            "host": "182.127.155.172",
+            "date_added": "2026-12-05 07:01:06 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
@@ -55,136 +99,86 @@
             },
             "reporter": "adliwahid",
             "larted": "true",
-            "tags": [
-                "mirai"
-            ]
+            "tags": null
         },
         {
-            "id": 4088783,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088783\/",
-            "url": "http:\/\/182.127.104.151:40991\/i",
+            "id": 4092585,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092585\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Farhan-S\/Highest_Hand_Card_Game\/refs\/heads\/master\/app\/src\/androidTest\/java\/com\/codeclan\/example\/cardgame\/public\/fonts\/fa-solid-700.ttf",
             "url_status": "online",
-            "host": "182.127.104.151",
-            "date_added": "2026-12-04 00:32:07 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-05 07:01:06 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4088781,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088781\/",
-            "url": "http:\/\/222.141.38.218:35748\/bin.sh",
+            "id": 4092584,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092584\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Farhan-S\/flutter_monorepo_clean_architecture\/refs\/heads\/main\/packages\/app\/android\/app\/src\/main\/kotlin\/com\/example\/app\/public\/fonts\/fa-solid-700.ttf",
             "url_status": "online",
-            "host": "222.141.38.218",
-            "date_added": "2026-12-04 00:32:06 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-05 06:45:10 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "adliwahid",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4088780,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088780\/",
-            "url": "http:\/\/60.22.87.70:35134\/.i",
+            "id": 4092583,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092583\/",
+            "url": "https:\/\/raw.githubusercontent.com\/WorkForUse\/CpiSM-Eproject\/refs\/heads\/main\/before%20footer%20section\/public\/fonts\/fa-solid-700.ttf",
             "url_status": "online",
-            "host": "60.22.87.70",
-            "date_added": "2026-12-04 00:25:08 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-05 06:45:09 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "amirulcyber",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         },
         {
-            "id": 4088774,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088774\/",
-            "url": "http:\/\/191.243.174.35:57761\/.i",
+            "id": 4092582,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4092582\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Farhan-S\/BrainAdornApps\/refs\/heads\/master\/app\/src\/androidTest\/java\/com\/pirhotech\/brainadorn\/public\/fonts\/fa-solid-700.ttf",
             "url_status": "online",
-            "host": "191.243.174.35",
-            "date_added": "2026-12-04 00:24:07 UTC",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-05 06:45:09 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "amirulcyber",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "mirai"
-            ]
-        },
-        {
-            "id": 4088775,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088775\/",
-            "url": "http:\/\/191.243.174.35:57761\/i",
-            "url_status": "online",
-            "host": "191.243.174.35",
-            "date_added": "2026-12-04 00:24:07 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "amirulcyber",
-            "larted": "true",
-            "tags": [
-                "mirai"
-            ]
-        },
-        {
-            "id": 4088776,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088776\/",
-            "url": "http:\/\/27.207.149.21:57185\/.i",
-            "url_status": "online",
-            "host": "27.207.149.21",
-            "date_added": "2026-12-04 00:24:07 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "amirulcyber",
-            "larted": "true",
-            "tags": [
-                "dakkatoni",
-                "Mozi"
-            ]
-        },
-        {
-            "id": 4088777,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4088777\/",
-            "url": "http:\/\/42.224.155.46:54228\/.i",
-            "url_status": "online",
-            "host": "42.224.155.46",
-            "date_added": "2026-12-04 00:24:07 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "amirulcyber",
-            "larted": "true",
-            "tags": [
-                "dakkatoni",
-                "Mozi"
+                "github",
+                "js",
+                "VSCode"
             ]
         }
     ]
