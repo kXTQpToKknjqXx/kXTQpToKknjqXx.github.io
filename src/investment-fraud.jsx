@@ -32,6 +32,7 @@
                 atMvr: "при ГДБОП-МВР",
                 rights: "Всички права запазени.",
                 partOf: "част от ГДБОП",
+                reportCta: "Подай сигнал",
                 toGdbop: "Към gdbop.bg →",
                 loading: "Зареждане на домейни..."
             },
@@ -58,6 +59,7 @@
                 atMvr: "at GDCOC-MoI",
                 rights: "All rights reserved.",
                 partOf: "part of GDCOC",
+                reportCta: "Submit a report",
                 toGdbop: "To gdbop.bg →",
                 loading: "Loading domains..."
             }
@@ -509,7 +511,7 @@
                     <div className="fixed top-6 right-6 z-50 flex items-center gap-3 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full">
                         {/* GDCOC Link */}
                         <a
-                            href="https://gdbop.bg"
+                            href="https://report.cybercrime.bg"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="flex items-center gap-2 border-r border-slate-700/50 pr-3 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
@@ -520,7 +522,7 @@
                                 className="h-6 w-auto"
                             />
                             <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap">
-                                {TRANSLATIONS[lang].partOf}
+                                {TRANSLATIONS[lang].reportCta}
                             </span>
                         </a>
 
