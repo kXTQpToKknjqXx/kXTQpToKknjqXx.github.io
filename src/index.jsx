@@ -24,7 +24,9 @@
                 videoTitle: "Видеоканал",
                 tipsTitle: "СЪВЕТИ ЗА КИБЕРСИГУРНОСТ",
                 crimeTypesTitle: "ЗАПЛАХИ",
-                ctaText: "Ако сте жертва или свидетел на киберпрестъпление, подайте сигнал в най-близкото районно полицейско управление или на място в дирекция",
+                ctaText: "Ако сте жертва или свидетел на киберпрестъпление, подайте сигнал в най-близкото районно полицейско управление или чрез",
+                ctaFormLink: "формата за подаване на сигнал",
+                ctaTo: "към дирекция",
                 ctaDirectorate: "Киберпрестъпност",
                 ctaMvr: "при ГДБОП-МВР",
                 footerTitle: "Дирекция Киберпрестъпност, ГДБОП-МВР",
@@ -71,7 +73,9 @@
                 videoTitle: "Video Channel",
                 tipsTitle: "CYBERSECURITY TIPS",
                 crimeTypesTitle: "THREATS",
-                ctaText: "If you are a victim or witness of a cybercrime, report it to the nearest police station or at the Directorate",
+                ctaText: "If you are a victim or witness of a cybercrime, report it to the nearest police station or through the",
+                ctaFormLink: "online report form",
+                ctaTo: "of the Directorate",
                 ctaDirectorate: "Cybercrime",
                 ctaMvr: "at GDCOC-MoI",
                 footerTitle: "Cybercrime Directorate, General Directorate Combating Organised Crime, Bulgarian Ministry of the Interior",
@@ -1524,7 +1528,7 @@
                     <div className="container mx-auto px-4 relative">
                         <div className="max-w-4xl mx-auto glass-panel bg-slate-900/80 backdrop-blur-lg p-8 md:p-12 rounded-2xl border border-white/10 text-center shadow-2xl">
                             <p className="text-lg md:text-xl font-medium leading-relaxed text-white">
-                                {t.ctaText} <span className="text-gdbop-blue font-bold">{t.ctaDirectorate}</span> {t.ctaMvr}
+                                {t.ctaText} <a href="https://report.cybercrime.bg" className="underline decoration-gdbop-blue/60 underline-offset-4 hover:text-gdbop-blue transition-colors">{t.ctaFormLink}</a> {t.ctaTo} <span className="text-gdbop-blue font-bold">{t.ctaDirectorate}</span> {t.ctaMvr}
                             </p>
                         </div>
                     </div>
