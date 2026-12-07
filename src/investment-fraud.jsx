@@ -27,7 +27,9 @@
                 important: "Важно Съобщение",
                 warningText: "Списък на сайтове и домейни, за които дирекция Киберпрестъпност при ГДБОП-МВР е установила, че се използват за извършване на Инвестиционни измами! Ако Ви приканват или вече сте инвестирали средства в някои от тях, незабавно преустановете всякакви плащания и комуникация с измамниците и сигнализирайте полицията! Липсата на сайт в този списък не означава, че той не е измамен!",
                 warningText2: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Absence of a site on this list does not mean that it is not fraudulent!",
-                reportText: "Ако сте жертва или свидетел на киберпрестъпление, подайте сигнал в най-близкото районно полицейско управление или на място в дирекция",
+                reportText: "Ако сте жертва или свидетел на киберпрестъпление, подайте сигнал в най-близкото районно полицейско управление или чрез",
+                reportFormLink: "формата за подаване на сигнал",
+                reportTo: "към дирекция",
                 subDirectorate: "Киберпрестъпност",
                 atMvr: "при ГДБОП-МВР",
                 rights: "Всички права запазени.",
@@ -54,7 +56,9 @@
                 important: "Important Message",
                 warningText: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Square brackets added intentionally to prevent users from visiting bad website! Absence of a site on this list does not mean that it is not fraudulent!",
                 warningText2: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Square brackets added intentionally to prevent users from visiting bad website! Absence of a site on this list does not mean that it is not fraudulent!",
-                reportText: "If you are a victim or witness of a cybercrime, report it to the nearest district police station or at the Directorate",
+                reportText: "If you are a victim or witness of a cybercrime, report it to the nearest district police station or through the",
+                reportFormLink: "online report form",
+                reportTo: "of the Directorate",
                 subDirectorate: "Cybercrime",
                 atMvr: "at GDCOC-MoI",
                 rights: "All rights reserved.",
@@ -354,7 +358,7 @@
                         {/* Report Info */}
                         <div className="max-w-4xl p-6 rounded-lg bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 border border-slate-700 shadow-lg">
                             <p className="text-white text-lg leading-relaxed font-medium">
-                                {t.reportText} <span className="text-gdbop-blue font-bold">{t.subDirectorate}</span> {t.atMvr}
+                                {t.reportText} <a href="https://report.cybercrime.bg" className="underline decoration-gdbop-blue/60 underline-offset-4 hover:text-gdbop-blue transition-colors">{t.reportFormLink}</a> {t.reportTo} <span className="text-gdbop-blue font-bold">{t.subDirectorate}</span> {t.atMvr}
                             </p>
                         </div>
 
