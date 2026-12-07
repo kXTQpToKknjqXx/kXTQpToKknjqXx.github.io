@@ -54,6 +54,7 @@
                 page: "Page",
                 of: "от",
                 partOf: "част от ГДБОП",
+                reportCta: "Подай сигнал",
                 toGdbop: "Към gdbop.bg →",
                 model: "МОДЕЛ",
                 searchPlaceholder: "Търсене на домейн..."
@@ -100,6 +101,7 @@
                 page: "Page",
                 of: "of",
                 partOf: "part of GDCOC",
+                reportCta: "Submit a report",
                 toGdbop: "To gdbop.bg →",
                 model: "MODEL",
                 searchPlaceholder: "Search domain..."
@@ -425,7 +427,7 @@
                     <div className="container mx-auto px-4 py-4 flex items-center justify-between">
                         {/* 1. Logo Section (Left) */}
                         {/* 1. Logo Section (Left) */}
-                        <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer w-[220px]" onClick={() => scrollToSection('home')}>
+                        <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer w-auto lg:w-[220px]" onClick={() => scrollToSection('home')}>
                             <ShieldCheck className="text-gdbop-blue" size={28} />
                             <span className="font-bold text-white tracking-wider hidden xl:block">CYBERCRIME.BG</span>
                         </div>
@@ -459,7 +461,7 @@
                         <div className="hidden lg:flex flex-shrink-0 items-center justify-end gap-3 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full">
                             {/* GDCOC Link */}
                             <a
-                                href="https://gdbop.bg"
+                                href="https://report.cybercrime.bg"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-2 border-r border-slate-700 pr-4 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
@@ -470,7 +472,7 @@
                                     className="h-6 w-auto"
                                 />
                                 <span className="text-[10px] xl:text-xs text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap">
-                                    {t.partOf}
+                                    {t.reportCta}
                                 </span>
                             </a>
 
@@ -485,27 +487,27 @@
                         </div>
 
                         {/* Mobile Menu Button (Hamburger) */}
-                        <div className="lg:hidden flex items-center gap-3 ml-auto">
+                        <div className="lg:hidden flex items-center gap-3 ml-auto min-w-0">
                             {/* Mobile Controls Pill (GDCOC badge + Language) */}
-                            <div className="flex items-center gap-2 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full">
+                            <div className="flex items-center gap-2 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full min-w-0">
                                 <a
-                                    href="https://gdbop.bg"
+                                    href="https://report.cybercrime.bg"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="flex items-center gap-2 border-r border-slate-700/50 pr-2 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
+                                    className="flex items-center gap-2 border-r border-slate-700/50 pr-2 opacity-70 hover:opacity-100 transition-opacity group/gdcoc min-w-0"
                                 >
                                     <img
                                         src={lang === 'en' ? 'images/gdcoc_logo_en.png' : 'images/gdcoc_logo_bg.png'}
                                         alt="GDCOC Logo"
-                                        className="h-5 w-auto"
+                                        className="h-5 w-auto flex-shrink-0 max-[359px]:hidden"
                                     />
-                                    <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap hidden sm:inline">
-                                        {t.partOf}
+                                    <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide truncate">
+                                        {t.reportCta}
                                     </span>
                                 </a>
                                 <button
                                     onClick={() => setLang(lang === 'bg' ? 'en' : 'bg')}
-                                    className="flex items-center gap-1 text-gdbop-blue hover:text-white transition-colors text-xs font-bold font-mono"
+                                    className="flex items-center gap-1 flex-shrink-0 text-gdbop-blue hover:text-white transition-colors text-xs font-bold font-mono"
                                 >
                                     <Globe size={14} />
                                     {lang === 'bg' ? 'EN' : 'BG'}
@@ -514,7 +516,7 @@
 
                             <button
                                 onClick={() => setIsMenuOpen(!isMenuOpen)}
-                                className="text-white p-2"
+                                className="text-white p-2 flex-shrink-0"
                             >
                                 {isMenuOpen ? <TrendingDown className="rotate-45" size={24} /> : <TrendingDown size={24} />}
                             </button>
