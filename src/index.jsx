@@ -57,7 +57,7 @@
                 of: "от",
                 partOf: "част от ГДБОП",
                 reportCta: "Подай сигнал",
-                toGdbop: "Към gdbop.bg →",
+                toGdbop: "Част от ГДБОП →",
                 model: "МОДЕЛ",
                 searchPlaceholder: "Търсене на домейн..."
             },
@@ -106,7 +106,7 @@
                 of: "of",
                 partOf: "part of GDCOC",
                 reportCta: "Submit a report",
-                toGdbop: "To gdbop.bg →",
+                toGdbop: "Part of GDCOC →",
                 model: "MODEL",
                 searchPlaceholder: "Search domain..."
             }
@@ -470,11 +470,6 @@
                                 rel="noopener noreferrer"
                                 className="flex items-center gap-2 border-r border-slate-700 pr-4 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
                             >
-                                <img
-                                    src={lang === 'en' ? 'images/gdcoc_logo_en.png' : 'images/gdcoc_logo_bg.png'}
-                                    alt="GDCOC Logo"
-                                    className="h-6 w-auto"
-                                />
                                 <span className="text-[10px] xl:text-xs text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap">
                                     {t.reportCta}
                                 </span>
@@ -500,11 +495,6 @@
                                     rel="noopener noreferrer"
                                     className="flex items-center gap-2 border-r border-slate-700/50 pr-2 opacity-70 hover:opacity-100 transition-opacity group/gdcoc min-w-0"
                                 >
-                                    <img
-                                        src={lang === 'en' ? 'images/gdcoc_logo_en.png' : 'images/gdcoc_logo_bg.png'}
-                                        alt="GDCOC Logo"
-                                        className="h-5 w-auto flex-shrink-0 max-[359px]:hidden"
-                                    />
                                     <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide truncate">
                                         {t.reportCta}
                                     </span>
