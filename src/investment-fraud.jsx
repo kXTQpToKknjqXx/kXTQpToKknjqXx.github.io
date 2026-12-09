@@ -35,7 +35,7 @@
                 rights: "Всички права запазени.",
                 partOf: "част от ГДБОП",
                 reportCta: "Подай сигнал",
-                toGdbop: "Към gdbop.bg →",
+                toGdbop: "Част от ГДБОП →",
                 loading: "Зареждане на домейни..."
             },
             en: {
@@ -64,7 +64,7 @@
                 rights: "All rights reserved.",
                 partOf: "part of GDCOC",
                 reportCta: "Submit a report",
-                toGdbop: "To gdbop.bg →",
+                toGdbop: "Part of GDCOC →",
                 loading: "Loading domains..."
             }
         };
@@ -520,11 +520,6 @@
                             rel="noopener noreferrer"
                             className="flex items-center gap-2 border-r border-slate-700/50 pr-3 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
                         >
-                            <img
-                                src={lang === 'en' ? 'images/gdcoc_logo_en.png' : 'images/gdcoc_logo_bg.png'}
-                                alt="GDCOC Logo"
-                                className="h-6 w-auto"
-                            />
                             <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap">
                                 {TRANSLATIONS[lang].reportCta}
                             </span>
