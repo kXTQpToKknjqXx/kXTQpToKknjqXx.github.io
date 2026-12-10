@@ -2,223 +2,183 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4172459,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172459\/",
-            "url": "https:\/\/raw.githubusercontent.com\/wasim47\/easy-pos-software\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:18 UTC",
+            "id": 4183912,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183912\/",
+            "url": "https:\/\/79.43.175.22.nip.io",
+            "url_status": "offline",
+            "host": "79.43.175.22.nip.io",
+            "date_added": "2026-12-10 13:56:26 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "jjjacer",
+            "larted": "false",
+            "tags": null
+        },
+        {
+            "id": 4183911,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183911\/",
+            "url": "http:\/\/79.31.143.62:17493\/Mozi.a",
+            "url_status": "online",
+            "host": "79.31.143.62",
+            "date_added": "2026-12-10 13:56:04 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "adliwahid",
+            "larted": "true",
+            "tags": null
+        },
+        {
+            "id": 4183910,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183910\/",
+            "url": "http:\/\/120.28.199.24:41063\/bin.sh",
+            "url_status": "online",
+            "host": "120.28.199.24",
+            "date_added": "2026-12-10 13:47:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "adliwahid",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "Mozi"
             ]
         },
         {
-            "id": 4172458,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172458\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Zawwar6\/Game\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183909,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183909\/",
+            "url": "http:\/\/42.224.1.131:35173\/i",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:15 UTC",
+            "host": "42.224.1.131",
+            "date_added": "2026-12-10 13:47:06 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "adliwahid",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "Mozi"
             ]
         },
         {
-            "id": 4172457,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172457\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Zawwar6\/Lift\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183908,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183908\/",
+            "url": "http:\/\/182.126.114.106:56316\/i",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:15 UTC",
+            "host": "182.126.114.106",
+            "date_added": "2026-12-10 13:47:05 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "adliwahid",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "Mozi"
             ]
         },
         {
-            "id": 4172456,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172456\/",
-            "url": "https:\/\/raw.githubusercontent.com\/wasim47\/Email-listner\/refs\/heads\/main\/Editor\/ckeditor\/plugin\/kcfinder-3.12\/kcfinder-3.12\/themes\/dark\/img\/files\/big\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183907,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183907\/",
+            "url": "http:\/\/151.237.28.235:1299\/i",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:14 UTC",
+            "host": "151.237.28.235",
+            "date_added": "2026-12-10 13:40:13 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "spydisec",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "elf",
+                "mirai"
             ]
         },
         {
-            "id": 4172455,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172455\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Zawwar6\/web1\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183906,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183906\/",
+            "url": "http:\/\/219.155.92.112:43395\/i",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:13 UTC",
+            "host": "219.155.92.112",
+            "date_added": "2026-12-10 13:36:11 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "geenensp",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "32-bit",
+                "elf",
+                "mips",
+                "Mozi"
             ]
         },
         {
-            "id": 4172454,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172454\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Zawwar6\/Expiry\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183905,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183905\/",
+            "url": "http:\/\/42.229.152.181:45603\/bin.sh",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:13 UTC",
+            "host": "42.229.152.181",
+            "date_added": "2026-12-10 13:32:09 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "adliwahid",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "Mozi"
             ]
         },
         {
-            "id": 4172453,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172453\/",
-            "url": "https:\/\/raw.githubusercontent.com\/wasim47\/routine-management-software\/refs\/heads\/main\/asset\/admin\/js\/core\/libraries\/jquery_ui\/globalize\/cultures\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183904,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183904\/",
+            "url": "http:\/\/42.224.1.131:35173\/bin.sh",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:13 UTC",
+            "host": "42.224.1.131",
+            "date_added": "2026-12-10 13:32:06 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "adliwahid",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "Mozi"
             ]
         },
         {
-            "id": 4172452,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172452\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Zawwar6\/RPS-game\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
+            "id": 4183903,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4183903\/",
+            "url": "http:\/\/130.12.209.153:49816\/bin.sh",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:13 UTC",
+            "host": "130.12.209.153",
+            "date_added": "2026-12-10 13:32:05 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "adliwahid",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
-            ]
-        },
-        {
-            "id": 4172451,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172451\/",
-            "url": "https:\/\/raw.githubusercontent.com\/wasim47\/live-chat-with-php-and-ajax\/refs\/heads\/main\/chat\/public\/fonts\/fa-solid-700.ttf",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:13 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "mboll_research",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
-            ]
-        },
-        {
-            "id": 4172450,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4172450\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Zawwar6\/signup\/refs\/heads\/main\/public\/fonts\/fa-solid-700.ttf",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-09 10:34:13 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "mboll_research",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "Mozi"
             ]
         }
     ]
