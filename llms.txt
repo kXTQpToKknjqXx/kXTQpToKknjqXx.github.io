@@ -1,0 +1,23 @@
+# Киберпрестъпност – ГДБОП-МВР (cybercrime.bg)
+
+> Официален сайт на дирекция „Киберпрестъпност“ към Главна дирекция „Борба с организираната престъпност“ (ГДБОП), Министерство на вътрешните работи, България.
+
+## Подаване на сигнал за киберпрестъпление
+
+- Сигнал се подава онлайн чрез формата на https://report.cybercrime.bg
+- Сигнал може да се подаде и в най-близкото районно полицейско управление.
+- При непосредствена опасност се обадете на 112.
+
+## Страници
+
+- [Начало](https://www.cybercrime.bg/): видове киберпрестъпления, съвети за киберсигурност, бюлетин за зловредни ресурси и фишинг домейни, контакти.
+- [Инвестиционни измами](https://www.cybercrime.bg/investment-fraud.html): списък на сайтове и домейни, за които дирекцията е установила, че се използват за инвестиционни измами.
+- [Подай сигнал](https://report.cybercrime.bg): онлайн формата за сигнали.
+
+## Адрес
+
+Дирекция „Киберпрестъпност“, ГДБОП-МВР, гр. София, бул. „Александър Малинов“ № 1.
+
+## English
+
+Official website of the Cybercrime Directorate, General Directorate Combating Organised Crime (GDCOC), Bulgarian Ministry of the Interior. Cybercrime reports are filed online at https://report.cybercrime.bg or at the nearest police station. In an emergency, call 112.
