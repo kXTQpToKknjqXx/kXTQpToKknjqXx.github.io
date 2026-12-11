@@ -543,32 +543,10 @@
             );
         };
 
-        // True once the element comes within about a screen of the viewport, so
-        // third-party embeds load only when the visitor is getting close to them.
-        const useNearViewport = (ref) => {
-            const [near, setNear] = useState(false);
-            useEffect(() => {
-                if (near) return undefined;
-                const el = ref.current;
-                if (!el || !('IntersectionObserver' in window)) {
-                    setNear(true);
-                    return undefined;
-                }
-                const io = new IntersectionObserver((entries) => {
-                    if (entries.some((e) => e.isIntersecting)) setNear(true);
-                }, { rootMargin: '800px 0px' });
-                io.observe(el);
-                return () => io.disconnect();
-            }, [near]);
-            return near;
-        };
-
         // Blog Section Component (Facebook)
         const BlogSection = ({ lang }) => {
             const t = TRANSLATIONS[lang];
             const [isLoaded, setIsLoaded] = useState(false);
-            const frameRef = useRef(null);
-            const near = useNearViewport(frameRef);
 
             return (
                 <section id="blog-feed" className="container mx-auto px-4 py-16 relative z-10">
@@ -597,7 +575,7 @@
                                     <div className="absolute w-full h-[2px] bg-gdbop-blue/30 top-0 animate-scan"></div>
                                 </div>
 
-                                <div ref={frameRef} className="flex justify-center bg-slate-900 rounded-lg overflow-hidden">
+                                <div className="flex justify-center bg-slate-900 rounded-lg overflow-hidden">
                                     {/* Skeleton Loading State */}
                                     {!isLoaded && (
                                         <div className="absolute inset-0 flex items-center justify-center bg-slate-900 z-10">
@@ -608,7 +586,7 @@
                                         </div>
                                     )}
 
-                                    {near && <iframe
+                                    <iframe
                                         src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fwww.cybercrime.bg&tabs=timeline&width=500&height=800&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true&appId"
                                         width="500"
                                         height="800"
@@ -619,8 +597,7 @@
                                         allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                                         onLoad={() => setIsLoaded(true)}
                                         className="max-w-full"
-                                    ></iframe>}
-                                    {!near && <div style={{ width: 500, height: 800 }} className="max-w-full" />}
+                                    ></iframe>
                                 </div>
                             </div>
 
@@ -971,7 +948,7 @@
                 const ctx = canvas.getContext('2d');
                 if (!ctx) return;
 
-                let animationFrameId = null;
+                let animationFrameId;
 
                 let width = window.innerWidth;
                 let height = window.innerHeight;
@@ -1051,7 +1028,7 @@
                     });
                 };
 
-                const draw = () => {
+                const render = () => {
                     ctx.clearRect(0, 0, width, height);
 
                     // Use a fraction of the viewport for size to ensure it fits
@@ -1067,55 +1044,26 @@
                     ctx.shadowColor = 'rgba(71, 168, 246, 0.8)';
                     // Rotate inner cube in reverse and faster
                     drawCube(pointsInner, sizeBase * 0.5, 'rgba(71, 168, 246, 0.9)', 1, -angleX * 1.5, -angleY * 1.2, true);
-                };
 
-                const loop = () => {
                     angleX += 0.003;
                     angleY += 0.005;
-                    draw();
-                    animationFrameId = requestAnimationFrame(loop);
+
+                    animationFrameId = requestAnimationFrame(render);
                 };
 
-                // A still first frame right away; the rotation starts once the page has
-                // loaded, pauses while the tab is hidden, and stays off for visitors
-                // who asked their device for reduced motion.
-                const reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-                let started = false;
-                const start = () => {
-                    if (!started || reducedMotion || document.hidden || animationFrameId !== null) return;
-                    animationFrameId = requestAnimationFrame(loop);
-                };
-                const stop = () => {
-                    if (animationFrameId !== null) cancelAnimationFrame(animationFrameId);
-                    animationFrameId = null;
-                };
-                const begin = () => {
-                    started = true;
-                    start();
-                };
-
-                draw();
-                let beginTimer = null;
-                if (document.readyState === 'complete') beginTimer = setTimeout(begin, 0);
-                else window.addEventListener('load', begin, { once: true });
-                const handleVisibility = () => (document.hidden ? stop() : start());
-                document.addEventListener('visibilitychange', handleVisibility);
+                render();
 
                 const handleResize = () => {
                     width = window.innerWidth;
                     height = window.innerHeight;
                     canvas.width = width;
                     canvas.height = height;
-                    draw();
                 };
 
                 window.addEventListener('resize', handleResize);
                 return () => {
                     window.removeEventListener('resize', handleResize);
-                    window.removeEventListener('load', begin);
-                    document.removeEventListener('visibilitychange', handleVisibility);
-                    clearTimeout(beginTimer);
-                    stop();
+                    cancelAnimationFrame(animationFrameId);
                 };
             }, []);
 
@@ -1144,6 +1092,7 @@
         // Header Component
         const Header = ({ lang }) => {
             const t = TRANSLATIONS[lang];
+            const [isLoaded, setIsLoaded] = useState(false);
 
             // Determine logo path based on language
             const logoPath = lang === 'en' ? 'images/logo-en.png' : 'images/logo.png';
@@ -1156,10 +1105,8 @@
                         <img
                             src={logoPath}
                             alt="ГДБОП Logo"
-                            width="614"
-                            height="767"
-                            fetchpriority="high"
-                            className="relative h-48 md:h-56 w-auto object-contain drop-shadow-2xl"
+                            className={`relative h-48 md:h-56 w-auto object-contain drop-shadow-2xl transition-all duration-1000 transform ${isLoaded ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}
+                            onLoad={() => setIsLoaded(true)}
                             onError={(e) => {
                                 e.currentTarget.style.display = 'none';
                             }}
@@ -1184,11 +1131,8 @@
         const TikTokFeed = ({ lang }) => {
             const t = TRANSLATIONS[lang];
             const embedRef = useRef(null);
-            const sectionRef = useRef(null);
-            const near = useNearViewport(sectionRef);
 
             useEffect(() => {
-                if (!near) return undefined;
                 // Function to load the TikTok SDK
                 const loadTikTokSDK = () => {
                     // Check if script is already present
@@ -1222,10 +1166,10 @@
                     // We don't remove the script to avoid re-downloading on re-renders, 
                     // but we might want to ensure we don't duplicate.
                 };
-            }, [lang, near]); // Re-run if lang changes, though SDK handles itself mostly
+            }, [lang]); // Re-run if lang changes, though SDK handles itself mostly
 
             return (
-                <section id="video-feed" ref={sectionRef} className="container mx-auto px-4 py-16 z-10 relative">
+                <section id="video-feed" className="container mx-auto px-4 py-16 z-10 relative">
                     <div className="flex items-center justify-center mb-12 gap-4">
                         <h3 className="text-3xl md:text-5xl font-bold text-white text-center drop-shadow-[0_0_10px_rgba(255,255,255,0.5)] uppercase tracking-widest">
                             <span className="bg-clip-text text-transparent bg-gradient-to-r from-white via-gdbop-blue to-white">
