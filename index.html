@@ -33,7 +33,20 @@
 
 <body
     class="bg-gdbop-dark text-slate-100 font-sans antialiased overflow-x-hidden selection:bg-gdbop-blue selection:text-white">
-    <div id="root"></div>
+    <!-- The header is already here so it shows before the JavaScript has loaded;
+         React replaces it with the same markup (Header in src/index.jsx) when it starts.
+         Keep the two in step. -->
+    <div id="root"><div class="flex flex-col min-h-screen"><header id="home" class="relative pt-32 pb-8 px-4 flex flex-col items-center justify-center z-10">
+        <div class="relative mb-6">
+            <div class="absolute inset-0 bg-gdbop-blue rounded-full blur-[40px] opacity-20 animate-pulse"></div>
+            <img src="images/logo.png" alt="ГДБОП Logo" width="614" height="767" fetchpriority="high" class="relative h-48 md:h-56 w-auto object-contain drop-shadow-2xl">
+        </div>
+        <div class="text-center space-y-2 animate-float">
+            <h1 class="text-3xl md:text-5xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-white via-gdbop-blue to-white drop-shadow-lg uppercase">Борба с киберпрестъпността</h1>
+            <h2 class="text-xl md:text-2xl font-semibold tracking-widest text-slate-400 uppercase">ГДБОП-МВР</h2>
+        </div>
+        <div class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-24 h-1 bg-gradient-to-r from-transparent via-gdbop-blue to-transparent opacity-50"></div>
+    </header></div></div>
 
     <script src="assets/js/dist/index.bundle.js" defer></script>
 </body>
