@@ -518,11 +518,9 @@
                             href="https://report.cybercrime.bg"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="flex items-center gap-2 border-r border-slate-700/50 pr-3 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
+                            className="report-cta text-[11px] mr-1"
                         >
-                            <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap">
-                                {TRANSLATIONS[lang].reportCta}
-                            </span>
+                            {TRANSLATIONS[lang].reportCta}
                         </a>
 
                         {/* Language Toggle */}

@@ -468,11 +468,9 @@
                                 href="https://report.cybercrime.bg"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="flex items-center gap-2 border-r border-slate-700 pr-4 opacity-70 hover:opacity-100 transition-opacity group/gdcoc"
+                                className="report-cta text-[11px] xl:text-xs mr-1"
                             >
-                                <span className="text-[10px] xl:text-xs text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide whitespace-nowrap">
-                                    {t.reportCta}
-                                </span>
+                                {t.reportCta}
                             </a>
 
                             {/* Language Toggle */}
@@ -493,11 +491,9 @@
                                     href="https://report.cybercrime.bg"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="flex items-center gap-2 border-r border-slate-700/50 pr-2 opacity-70 hover:opacity-100 transition-opacity group/gdcoc min-w-0"
+                                    className="report-cta text-[10px] min-w-0"
                                 >
-                                    <span className="text-[10px] text-slate-400 group-hover/gdcoc:text-slate-200 transition-colors uppercase tracking-wide truncate">
-                                        {t.reportCta}
-                                    </span>
+                                    <span className="truncate">{t.reportCta}</span>
                                 </a>
                                 <button
                                     onClick={() => setLang(lang === 'bg' ? 'en' : 'bg')}
