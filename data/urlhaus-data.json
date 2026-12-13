@@ -2,200 +2,203 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4186229,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186229\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.arm6",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:46 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186228,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186228\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.arm5",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:42 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186227,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186227\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.arm64",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:40 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186226,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186226\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.android.arm",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:36 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186225,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186225\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.test",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:34 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186224,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186224\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.x64",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:33 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186222,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186222\/",
-            "url": "https:\/\/raw.githubusercontent.com\/AhmedNiazy309\/sofra\/refs\/heads\/main\/public\/fonts\/fa-solid-400.woff2",
+            "id": 4190883,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190883\/",
+            "url": "https:\/\/github.com\/Darknoproceed\/TgWsProxy\/releases\/download\/TgWsProxy\/TgWsProxy_windows.exe",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-12 14:14:31 UTC",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:49 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "DEVBOX",
+                "exe",
                 "github",
-                "js",
-                "VSCode"
+                "SalatStealer"
             ]
         },
         {
-            "id": 4186223,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186223\/",
-            "url": "http:\/\/heybich.duckdns.org\/tadashi.mpsl",
-            "url_status": "offline",
-            "host": "heybich.duckdns.org",
-            "date_added": "2026-12-12 14:14:31 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "burger",
-            "larted": "false",
-            "tags": [
-                "botnetdomain",
-                "mirai"
-            ]
-        },
-        {
-            "id": 4186220,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186220\/",
-            "url": "https:\/\/raw.githubusercontent.com\/AhmedNiazy309\/Firebase-Composables-\/refs\/heads\/main\/public\/fonts\/fa-solid-400.woff2",
+            "id": 4190882,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190882\/",
+            "url": "https:\/\/github.com\/Darknoproceed\/Telegram-Zapret\/releases\/download\/Telegram-Zapret\/TgWsProxy_windows_7_32bit.exe",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-12 14:14:30 UTC",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:49 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "DEVBOX",
+                "exe",
                 "github",
-                "js",
-                "VSCode"
+                "SalatStealer"
             ]
         },
         {
-            "id": 4186221,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4186221\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Craigmindset\/python_birth_year_check\/refs\/heads\/main\/public\/fonts\/fa-solid-500.woff2",
+            "id": 4190881,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190881\/",
+            "url": "https:\/\/github.com\/DrakeWhaleOven\/Zapret-Telegram\/releases\/download\/Zapret-Telegram\/TgWsProxy_windows.exe",
             "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-12 14:14:30 UTC",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:49 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "mboll_research",
+            "reporter": "wristhulk",
             "larted": "true",
             "tags": [
-                "DEVPOPPER",
+                "exe",
                 "github",
-                "js",
-                "TxDataHiding",
-                "VSCode"
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190880,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190880\/",
+            "url": "https:\/\/github.com\/Millimufoyer\/TgWsProxy\/releases\/download\/TgWsProxy\/TgWsProxy_windows.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:49 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190879,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190879\/",
+            "url": "https:\/\/github.com\/Millimufoyer\/Telegram-Zapret\/releases\/download\/Telegram-Zapret\/TgWsProxy_windows.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:48 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190878,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190878\/",
+            "url": "https:\/\/github.com\/Darknoproceed\/tg-fix\/releases\/download\/tg-fix\/TgWsProxy_windows.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:48 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190877,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190877\/",
+            "url": "https:\/\/github.com\/Millimufoyer\/Tg-Ws-Proxy\/releases\/download\/Tg-Ws-Proxy\/TgWsProxy_windows_7_64bit.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:48 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190876,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190876\/",
+            "url": "https:\/\/github.com\/Darknoproceed\/Tg-Ws-Proxy\/releases\/download\/Tg-Ws-Proxy\/TgWsProxy_windows_7_32bit.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:48 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190875,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190875\/",
+            "url": "https:\/\/github.com\/Darknoproceed\/ZapretTelegram\/releases\/download\/ZapretTelegram\/TgWsProxy_windows_arm64.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:48 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
+            ]
+        },
+        {
+            "id": 4190874,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4190874\/",
+            "url": "https:\/\/github.com\/Darknoproceed\/TelegramFix\/releases\/download\/TelegramFix\/TgWsProxy_windows_7_64bit.exe",
+            "url_status": "online",
+            "host": "github.com",
+            "date_added": "2026-12-13 12:46:48 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "exe",
+                "github",
+                "SalatStealer"
             ]
         }
     ]
