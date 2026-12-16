@@ -324,7 +324,7 @@
             {
                 id: 'ddos',
                 title: { bg: 'DDoS АТАКИ', en: 'DDoS' },
-                subtitle: { bg: 'Отказ на услуга', en: 'Denial of Service' },
+                subtitle: { bg: 'Блокиране на достъпа до интернет ресурс', en: 'Blocking access to an online resource' },
                 desc: {
                     bg: 'Разпределени атаки за отказ на услуга, които целят спиране или сериозно забавяне на достъпа до онлайн услуги, уебсайтове и мрежи чрез претоварване с огромен обем трафик от множество компрометирани устройства (ботнет). Престъпниците използват армии от заразени компютри, IoT устройства и сървъри за едновременно изпращане на заявки към целевата система. DDoS атаките се използват за изнудване, конкурентно саботиране, политически мотивирани акции или като отвличане на вниманието по време на други кибератаки. Могат да причинят значителни финансови загуби и репутационни щети.',
                     en: 'Distributed Denial of Service attacks aimed at stopping or severely slowing access to online services, websites, and networks by overwhelming them with massive volumes of traffic from multiple compromised devices (botnet). Criminals use armies of infected computers, IoT devices, and servers to simultaneously send requests to the target system. DDoS attacks are used for extortion, competitive sabotage, politically motivated actions, or as a distraction during other cyberattacks. They can cause significant financial losses and reputational damage.'
