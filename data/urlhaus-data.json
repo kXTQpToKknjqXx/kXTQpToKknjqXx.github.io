@@ -2,19 +2,19 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4233557,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233557\/",
-            "url": "https:\/\/raw.githubusercontent.com\/heinnthantsin\/artify\/refs\/heads\/main\/tailwind.config.js",
+            "id": 4240960,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240960\/",
+            "url": "https:\/\/raw.githubusercontent.com\/rabbaniborhan\/bd-weather\/refs\/heads\/main\/vite.config.js",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:28 UTC",
+            "date_added": "2026-12-20 04:29:24 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -24,19 +24,19 @@
             ]
         },
         {
-            "id": 4233556,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233556\/",
-            "url": "https:\/\/raw.githubusercontent.com\/NullDemiGod\/simple_shell\/refs\/heads\/main\/dist\/setup.js",
+            "id": 4240959,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240959\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Auda-frontend\/BrailleWalk\/refs\/heads\/main\/tailwind.config.js",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -46,19 +46,19 @@
             ]
         },
         {
-            "id": 4233555,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233555\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Tanvirgit07\/Secure-Note-Taking-frontend\/refs\/heads\/main\/postcss.config.mjs",
+            "id": 4240958,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240958\/",
+            "url": "https:\/\/raw.githubusercontent.com\/AkshaySangani\/IEKA-company\/refs\/heads\/master\/.vscode\/eslint",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -68,19 +68,19 @@
             ]
         },
         {
-            "id": 4233554,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233554\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Tanvirgit07\/MERN-BLOG-CLIENT\/refs\/heads\/main\/postcss.config.mjs",
+            "id": 4240957,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240957\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Monakhalil003\/TradingHeights\/refs\/heads\/master\/android\/service",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -90,19 +90,19 @@
             ]
         },
         {
-            "id": 4233553,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233553\/",
-            "url": "https:\/\/raw.githubusercontent.com\/NexaTech-Rwanda\/nex-App\/refs\/heads\/main\/postcss.config.js",
+            "id": 4240956,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240956\/",
+            "url": "https:\/\/raw.githubusercontent.com\/pixelscriptco\/smart_ui\/refs\/heads\/main\/src\/utils\/urlReplacer.js",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -112,19 +112,19 @@
             ]
         },
         {
-            "id": 4233552,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233552\/",
-            "url": "https:\/\/raw.githubusercontent.com\/thanhmati\/in-shorts\/refs\/heads\/main\/eslint.config.mjs",
+            "id": 4240955,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240955\/",
+            "url": "https:\/\/raw.githubusercontent.com\/rabbaniborhan\/node-express\/refs\/heads\/main\/routes\/user.js",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -134,19 +134,19 @@
             ]
         },
         {
-            "id": 4233551,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233551\/",
-            "url": "https:\/\/raw.githubusercontent.com\/aryansri-coc\/cogniback\/refs\/heads\/main\/backend\/src\/routes\/auth.routes.js",
+            "id": 4240954,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240954\/",
+            "url": "https:\/\/raw.githubusercontent.com\/rabbaniborhan\/agency\/refs\/heads\/main\/tailwind.config.js",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -156,19 +156,41 @@
             ]
         },
         {
-            "id": 4233550,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233550\/",
-            "url": "https:\/\/raw.githubusercontent.com\/shyamsphere\/xivy-next\/refs\/heads\/main\/apps\/storefront\/postcss.config.mjs",
+            "id": 4240953,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240953\/",
+            "url": "https:\/\/raw.githubusercontent.com\/rabbaniborhan\/DSA-WithJavascript\/refs\/heads\/main\/Algorithms\/public\/fonts\/fa-solid-700.ttf",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
+            "tags": [
+                "DEVPOPPER",
+                "github",
+                "js",
+                "PolinRider",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4240952,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240952\/",
+            "url": "https:\/\/raw.githubusercontent.com\/fsdteam8\/MathisAlarcon\/refs\/heads\/main\/postcss.config.mjs",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-20 04:29:23 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -178,41 +200,19 @@
             ]
         },
         {
-            "id": 4233549,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233549\/",
-            "url": "https:\/\/raw.githubusercontent.com\/legalmonkey\/aic_club_portal\/refs\/heads\/main\/postcss.config.mjs",
+            "id": 4240951,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4240951\/",
+            "url": "https:\/\/raw.githubusercontent.com\/rabbaniborhan\/bd-weather\/refs\/heads\/main\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:27 UTC",
+            "date_added": "2026-12-20 04:29:23 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4233548,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4233548\/",
-            "url": "https:\/\/raw.githubusercontent.com\/thanhmati\/saigonrush\/refs\/heads\/main\/eslint.config.js",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-19 04:39:26 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
