@@ -1,0 +1,43 @@
+name: Refresh lists
+
+# Maintenance job. Public logs, so nothing is printed; the exit code is the only
+# signal. Same supply-chain rules as scan-uploads.yml: pinned actions, hashed
+# packages, secrets only in the final step.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 3 * * *'
+
+concurrency:
+  group: refresh-lists
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install --quiet --require-hashes --no-deps --only-binary=:all: -r .github/scripts/requirements-scan.txt
+
+      - name: Run
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          LISTS_R2_ACCESS_KEY_ID: ${{ secrets.LISTS_R2_ACCESS_KEY_ID }}
+          LISTS_R2_SECRET_ACCESS_KEY: ${{ secrets.LISTS_R2_SECRET_ACCESS_KEY }}
+          LISTS_R2_BUCKET: ${{ secrets.LISTS_R2_BUCKET }}
+        run: python3 .github/scripts/refresh_lists.py
