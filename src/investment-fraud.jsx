@@ -38,6 +38,7 @@
                 unknownTitle: "Не открихме този сайт",
                 unknownText: "Проверяваме само платформи за инвестиции и криптоактиви. Банките и услугите за преводи и плащания обикновено не са в тези списъци.",
                 unknownNote: "Ако Ви предлагат да инвестирате чрез този сайт, не превеждайте пари, преди да проверите дружеството. Попитайте Комисията за финансов надзор (КФН) на безплатния телефон 0800 40 444. Списъкът ни не обхваща всички посредници от други държави в ЕС.",
+                unknownCrypto: "За криптоактиви: от 1 юли 2026 г. само лицензирани дружества могат да предлагат такива услуги в ЕС. Ако платформата не е в регистъра на ESMA, попитайте КФН, преди да я ползвате.",
                 partnerTitle: "Работи чрез лицензирани дружества",
                 partnerText: "Самата платформа не е в регистрите, които проверяваме. Тя посочва, че услугите ѝ се предоставят от:",
                 partnerSource: "страницата на платформата",
@@ -98,6 +99,7 @@
                 unknownTitle: "We did not find this site",
                 unknownText: "We only check platforms for investments and crypto-assets. Banks and money transfer or payment services are usually not on these lists.",
                 unknownNote: "If you are offered an investment through this site, do not transfer money before you check the firm. Ask the Financial Supervision Commission (FSC) on 0800 40 444 (toll-free in Bulgaria). Our list does not cover all firms from other EU countries.",
+                unknownCrypto: "For crypto-assets: since 1 July 2026 only licensed firms may offer such services in the EU. If the platform is not in the ESMA register, ask the FSC before you use it.",
                 partnerTitle: "Works through licensed firms",
                 partnerText: "The platform itself is not in the registers we check. It states that its services are provided by:",
                 partnerSource: "the platform's own page",
@@ -264,6 +266,7 @@
                         {status === 'unknown' && <>
                             <p>{t.unknownText}</p>
                             <p>{t.unknownNote}</p>
+                            <p>{t.unknownCrypto}</p>
                         </>}
                         {status === 'partner' && <>
                             <p>{t.partnerText}</p>
