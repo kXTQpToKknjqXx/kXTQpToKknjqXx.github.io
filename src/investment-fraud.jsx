@@ -18,7 +18,7 @@
                 openMap: "Отвори адреса в навигацията",
                 searchPlaceholder: "Адрес на сайт, напр. primer.com",
                 checkTitle: "Проверете сайта, преди да инвестирате",
-                checkHint: "Поставете адреса на платформата. Ще го сверим с измамните сайтове по-долу и с дружествата, които имат право да предлагат инвестиции и криптоактиви в България.",
+                checkHint: "Поставете адреса на платформата. Ще го сверим с измамните сайтове по-долу, с предупрежденията на финансови регулатори и с дружествата, които имат право да предлагат инвестиции и криптоактиви в България.",
                 checkButton: "Провери",
                 fraudTitle: "Измамна платформа",
                 fraudText: "Този сайт е в списъка на дирекция „Киберпрестъпност“ с платформи, използвани за измами. Не превеждайте пари и не давайте лични данни. Ако вече сте превели, свържете се веднага с банката си.",
@@ -35,6 +35,14 @@
                 similarTitle: "Внимание, възможна имитация",
                 similarText: "Този адрес прилича на сайт на лицензирано дружество, но не е същият. Сайтът на дружеството е:",
                 similarNote: "Не въвеждайте данни и не превеждайте пари, преди да се свържете с дружеството чрез посочения по-горе сайт.",
+                regulatorTitle: "Предупреждение от финансов регулатор",
+                regulatorText: "Този сайт е публикуван от регулатор като платформа без право да предлага инвестиции или криптоактиви. Предупреждението е от:",
+                regulatorFsc: "Комисия за финансов надзор (КФН)",
+                regulatorNote: "Не превеждайте пари и не давайте лични данни. Ако вече сте платили и не можете да си върнете парите, свържете се веднага с банката си и",
+                regulatorReport: "подайте сигнал",
+                regulatorAge: "Липсата на лиценз не винаги означава измама, а предупреждението може да е отпреди години. Проверете в КФН на безплатния телефон 0800 40 444.",
+                warningFsc: "предупреждение на КФН",
+                warningEsma: "списък на ESMA с нарушителите при криптоактивите",
                 unknownTitle: "Не открихме този сайт",
                 unknownText: "Проверяваме само платформи за инвестиции и криптоактиви. Банките и услугите за преводи и плащания обикновено не са в тези списъци.",
                 unknownNote: "Ако Ви предлагат да инвестирате чрез този сайт, не превеждайте пари, преди да проверите дружеството. Попитайте Комисията за финансов надзор (КФН) на безплатния телефон 0800 40 444. Списъкът ни не обхваща всички посредници от други държави в ЕС.",
@@ -79,7 +87,7 @@
                 openMap: "Open address in navigation",
                 searchPlaceholder: "Website address, e.g. example.com",
                 checkTitle: "Check the website before you invest",
-                checkHint: "Paste the platform's address. We compare it with the fraudulent sites below and with the firms allowed to offer investments and crypto-assets in Bulgaria.",
+                checkHint: "Paste the platform's address. We compare it with the fraudulent sites below, with warnings from financial regulators and with the firms allowed to offer investments and crypto-assets in Bulgaria.",
                 checkButton: "Check",
                 fraudTitle: "Fraudulent platform",
                 fraudText: "This site is on the Cybercrime Directorate's list of platforms used for fraud. Do not transfer money or share personal data. If you have already paid, contact your bank immediately.",
@@ -96,6 +104,14 @@
                 similarTitle: "Warning: possible imitation",
                 similarText: "This address looks like the website of a licensed firm, but it is not the same. The firm's website is:",
                 similarNote: "Do not enter data or transfer money before contacting the firm through the website shown above.",
+                regulatorTitle: "Warning from a financial regulator",
+                regulatorText: "A regulator has published this site as a platform with no right to offer investments or crypto-assets. The warning is from:",
+                regulatorFsc: "Financial Supervision Commission (FSC), Bulgaria",
+                regulatorNote: "Do not transfer money or share personal data. If you have already paid and cannot get your money back, contact your bank immediately and",
+                regulatorReport: "submit a report",
+                regulatorAge: "The lack of a licence does not always mean fraud, and the warning may be years old. Check with the FSC on 0800 40 444 (toll-free in Bulgaria).",
+                warningFsc: "FSC warning",
+                warningEsma: "ESMA list of non-compliant crypto-asset entities",
                 unknownTitle: "We did not find this site",
                 unknownText: "We only check platforms for investments and crypto-assets. Banks and money transfer or payment services are usually not on these lists.",
                 unknownNote: "If you are offered an investment through this site, do not transfer money before you check the firm. Ask the Financial Supervision Commission (FSC) on 0800 40 444 (toll-free in Bulgaria). Our list does not cover all firms from other EU countries.",
@@ -220,15 +236,17 @@
         const RESULT_STYLE = {
             fraud: { icon: AlertTriangle, box: 'border-red-500 bg-red-950/70', tint: 'text-red-300' },
             similar: { icon: AlertTriangle, box: 'border-amber-400 bg-amber-950/60', tint: 'text-amber-300' },
+            regulator: { icon: AlertTriangle, box: 'border-orange-500 bg-orange-950/60', tint: 'text-orange-300' },
             licensed: { icon: ShieldCheck, box: 'border-emerald-400 bg-emerald-950/60', tint: 'text-emerald-300' },
             partner: { icon: HelpCircle, box: 'border-gdbop-blue bg-slate-800/80', tint: 'text-gdbop-blue' },
             unknown: { icon: HelpCircle, box: 'border-slate-400 bg-slate-800/80', tint: 'text-slate-200' },
         };
 
-        const CheckResult = ({ result, licensed, lang, t }) => {
-            const { status, host, domain, partner, entities = [] } = result;
+        const CheckResult = ({ result, licensed, warnings, lang, t }) => {
+            const { status, host, domain, partner, warning, entities = [] } = result;
             const style = RESULT_STYLE[status] || RESULT_STYLE.unknown;
-            const date = licensed.checked.split('-').reverse().join('.');
+            const day = (iso) => iso.split('-').reverse().join('.');
+            const date = day(licensed.checked);
             const sources = (registers) => registers.filter((r) => licensed.sources[r]).map((r) => (
                 <a key={r} href={licensed.sources[r]} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">
                     {t[`register${r[0].toUpperCase()}${r.slice(1)}`]}
@@ -238,6 +256,8 @@
             const firm = (e) => <><strong className="text-white">{e.name}</strong>{e.trade ? ` (${e.trade})` : ''}, {e.eik ? `${t.eik} ${e.eik}` : country(e.country)}</>;
             const registers = entities.length ? [...new Set(entities.flatMap((e) => e.registers))] : Object.keys(licensed.sources);
             const title = t[`${status}Title`];
+            // A warning is [source, date]: one of the FSC's own, or a country's in the ESMA list.
+            const fsc = warning && warning[0].startsWith('fsc');
 
             return (
                 <div className={`mt-6 p-5 md:p-6 rounded-xl border-l-4 ${style.box} text-left`}>
@@ -259,6 +279,14 @@
                             <p>{t.licensedNote}</p>
                             {entities.some((e) => !e.eik) && <p>{t.licensedEu}</p>}
                         </>}
+                        {status === 'regulator' && <>
+                            <p>{t.regulatorText} <strong className="text-white">{fsc ? t.regulatorFsc : `${warnings.regulators[warning[0]]}, ${country(warning[0])}`}</strong>.</p>
+                            <p>{t.regulatorNote} <a href="https://report.cybercrime.bg" className="text-white underline underline-offset-4 hover:text-orange-200">{t.regulatorReport}</a>.</p>
+                            <p>{t.regulatorAge}</p>
+                            <p className="text-sm text-slate-300">
+                                {t.source} <a href={warnings.sources[fsc ? warning[0] : 'esma']} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">{fsc ? t.warningFsc : t.warningEsma}</a>{warning[1] && ` ${t.asOf} ${day(warning[1])}`}
+                            </p>
+                        </>}
                         {status === 'similar' && <>
                             <p>{t.similarText} <strong className="text-white font-mono inline-block max-w-full break-words">{domain}</strong> ({firm(entities[0])}).</p>
                             <p>{t.similarNote}</p>
@@ -275,7 +303,7 @@
                             <p>{t.licensedNote}</p>
                         </>}
                         {status === 'address' && <p>{t.addressText}</p>}
-                        {status !== 'fraud' && status !== 'address' && (
+                        {!['fraud', 'address', 'regulator'].includes(status) && (
                             <p className="text-sm text-slate-300">
                                 {t.source} {partner && <><a href={partner.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">{t.partnerSource}</a>; </>}{sources(registers).reduce((a, b) => [a, '; ', b])} {t.asOf} {date}
                             </p>
@@ -288,14 +316,14 @@
         // 4. Site check, and the searchable list of fraudulent domains
         const ITEMS_PER_PAGE = 30;
 
-        const DomainSearch = ({ lang, domains = [], licensed, loading }) => {
+        const DomainSearch = ({ lang, domains = [], licensed, warnings, loading }) => {
             const t = TRANSLATIONS[lang];
             const [searchQuery, setSearchQuery] = useState('');
             const [currentPage, setCurrentPage] = useState(1);
             const [checked, setChecked] = useState('');
-            // Without both lists an answer could be wrong, so none is given.
-            const ready = domains.length > 0 && licensed !== null;
-            const result = useMemo(() => (ready && checked ? checkSite(checked, domains, licensed.entities, licensed.partners) : null), [checked, domains, licensed, ready]);
+            // Without all lists an answer could be wrong, so none is given.
+            const ready = domains.length > 0 && licensed !== null && warnings !== null;
+            const result = useMemo(() => (ready && checked ? checkSite(checked, domains, licensed.entities, licensed.partners, warnings.sites) : null), [checked, domains, licensed, warnings, ready]);
 
             // The menu link ends in #check; the page is drawn after the browser looked for it.
             useEffect(() => {
@@ -406,7 +434,7 @@
                             </button>
                         </form>
                         <div role="status">
-                            {result && <CheckResult result={result} licensed={licensed} lang={lang} t={t} />}
+                            {result && <CheckResult result={result} licensed={licensed} warnings={warnings} lang={lang} t={t} />}
                             {checked && !loading && !ready && <p className="mt-6 text-amber-300">{t.checkFailed}</p>}
                         </div>
                     </div>
@@ -644,6 +672,7 @@
             const [lang, setLang] = useState('bg');
             const [domains, setDomains] = useState([]);
             const [licensed, setLicensed] = useState(null);
+            const [warnings, setWarnings] = useState(null);
             const [loading, setLoading] = useState(true);
 
             useEffect(() => {
@@ -656,7 +685,9 @@
                     .then((data) => setDomains(Array.isArray(data) ? data.filter((d) => typeof d === 'string') : []));
                 const licensedList = load('data/licensed-intermediaries.json')
                     .then((data) => setLicensed(Array.isArray(data.entities) && data.entities.length && data.sources && data.checked ? data : null));
-                Promise.allSettled([fraudList, licensedList]).then((results) => {
+                const warningList = load('data/regulator-warnings.json')
+                    .then((data) => setWarnings(data.sites && data.sources && data.regulators ? data : null));
+                Promise.allSettled([fraudList, licensedList, warningList]).then((results) => {
                     results.filter((r) => r.status === 'rejected').forEach((r) => console.error('Error loading a list:', r.reason));
                     setLoading(false);
                 });
@@ -700,7 +731,7 @@
 
                     <Header lang={lang} />
                     <WarningSection lang={lang} />
-                    <DomainSearch lang={lang} domains={domains} licensed={licensed} loading={loading} />
+                    <DomainSearch lang={lang} domains={domains} licensed={licensed} warnings={warnings} loading={loading} />
                     <Footer lang={lang} />
                     <BackToTop />
                 </>

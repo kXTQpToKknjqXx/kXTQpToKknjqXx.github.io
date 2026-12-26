@@ -70,6 +70,11 @@ const brandOf = (host) => {
 // usually a different, legitimate site (postbank.de, allianz.com).
 const COMMON = new Set(['benchmark', 'uptrend', 'denovo', 'focalpoint', 'postbank', 'allianz', 'amundi', 'bnpparibas', 'citigroup', 'municipalbank', 'altcoins', 'intercapitalmarkets']);
 
+// Known sites and ordinary words that are one letter away from a firm's name: investing.com
+// is not an imitation of ainvesting.eu.
+const NOT_IMITATIONS = new Set(['eurofinance.com']);
+const WORDS = new Set(['investing', 'factoring']);
+
 // At most one letter added, dropped, replaced or swapped with its neighbour.
 const oneOff = (a, b) => {
     if (a === b) return true;
@@ -81,6 +86,7 @@ const oneOff = (a, b) => {
 };
 
 const resembles = (host, site) => {
+    if (NOT_IMITATIONS.has(host) || WORDS.has(brandOf(host))) return false;
     const seen = host.split('.').map(decodeLabel);
     const plain = seen.map(latin);
     if (plain.join('.') !== seen.join('.') && within(plain.join('.'), site)) return true;
@@ -94,12 +100,15 @@ const resembles = (host, site) => {
 
 // `partners` are platforms without a licence of their own that name the licensed firms
 // (`via`) behind their services.
+// `warnings` (data/regulator-warnings.json) maps a site to [source, date]: financial regulators
+// have published it as having no right to offer investments or crypto-assets. A licence wins
+// over it, because some firms were licensed after the warning.
 
-// -> { status: 'fraud' | 'licensed' | 'partner' | 'similar' | 'unknown', host, domain?, entities?, partner? }
+// -> { status: 'fraud' | 'licensed' | 'regulator' | 'partner' | 'similar' | 'unknown', host, domain?, entities?, partner?, warning? }
 //    { status: 'address' } when it is not a full address, or null for nothing to check.
 // A name alone is never answered: fraudsters use the names of real firms.
 // The fraud list always wins.
-export const checkSite = (input, fraudDomains, entities, partners = []) => {
+export const checkSite = (input, fraudDomains, entities, partners = [], warnings = {}) => {
     const host = parseHost(input);
     if (!host) return String(input).trim() ? { status: 'address' } : null;
     const fraud = fraudDomains.find((d) => within(host, d.toLowerCase()));
@@ -107,7 +116,11 @@ export const checkSite = (input, fraudDomains, entities, partners = []) => {
     // Several firms of one group can share a site.
     const owners = entities.filter((e) => e.sites.some((s) => within(host, s)));
     if (owners.length) return { status: 'licensed', host, domain: owners[0].sites.find((s) => within(host, s)), entities: owners };
-    const partner = partners.find((p) => within(host, p.site));
+    // bg.shop.example.com -> shop.example.com -> example.com
+    for (let d = host; d.includes('.'); d = d.slice(d.indexOf('.') + 1)) {
+        if (Object.hasOwn(warnings, d)) return { status: 'regulator', host, domain: d, warning: warnings[d] };
+    }
+    const partner = partners.find((p) => [p.site, ...(p.aliases || [])].some((s) => within(host, s)));
     if (partner) return { status: 'partner', host, domain: partner.site, partner, entities: entities.filter((e) => partner.via.includes(e.name)) };
     if (entities.some((e) => e.related.some((r) => within(host, r)))) return { status: 'unknown', host };
     for (const entity of entities) {
