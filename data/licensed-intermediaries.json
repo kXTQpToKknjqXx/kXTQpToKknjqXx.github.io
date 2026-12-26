@@ -52,7 +52,7 @@
     {"name": "УНИКРЕДИТ БУЛБАНК АД", "eik": "831919536", "registers": ["broker"], "sites": ["unicreditbulbank.bg"], "related": ["unicreditgroup.bg"]},
     {"name": "ФАВОРИТ АД", "eik": "121631500", "registers": ["broker"], "sites": ["ipfavorit.com"], "related": []},
     {"name": "ГРАНД КЕПИТАЛ ООД", "eik": "203373259", "registers": ["broker"], "sites": ["grandcapital.bg"], "related": []},
-    {"name": "ФАКТОРИ АД", "eik": "121550393", "registers": ["broker"], "sites": ["factori-bg.com"], "related": []},
+    {"name": "ФАКТОРИ АД", "eik": "121550393", "registers": ["broker"], "sites": ["factori-bg.com"], "related": ["factorybg.com"]},
     {"name": "ЕВЪР ФАЙНЕНШЪЛ АД", "eik": "831649724", "registers": ["broker"], "sites": ["ever.bg"], "related": []},
     {"name": "ФОУКАЛ ПОЙНТ ИНВЕСТМЪНТС АД", "eik": "121712048", "registers": ["broker"], "sites": ["focalpoint.bg"], "related": []},
     {"name": "ЦЕНТРАЛНА КООПЕРАТИВНА БАНКА АД", "eik": "831447150", "registers": ["broker"], "sites": ["ccbank.bg"], "related": []},
@@ -456,11 +456,15 @@
     {"name": "Zemblanco Investments Ltd", "country": "CY", "registers": ["mifid", "cysec"], "sites": ["zemblanco.com"], "related": []},
     {"name": "zerohash europe B.V.", "trade": "zerohash europe", "country": "NL", "registers": ["esma"], "sites": ["zerohash.com"], "related": []},
     {"name": "Zillion Bits Limited", "trade": "ZBX", "country": "MT", "registers": ["esma"], "sites": ["zbx.com"], "related": []},
-    {"name": "Zodia Custody (Europe) S.A.", "trade": "Zodia", "country": "LU", "registers": ["esma"], "sites": ["zodia-custody.com"], "related": []}
+    {"name": "Zodia Custody (Europe) S.A.", "trade": "Zodia", "country": "LU", "registers": ["esma"], "sites": ["zodia-custody.com"], "related": []},
+    {"name": "Partners Investments, o.c.p., a.s.", "country": "SK", "registers": ["mifid"], "sites": ["partnersinvestments.sk"], "related": ["partnersgroup.bg", "pgbg.bg"], "guard": ["partnersinvestments.sk"]},
+    {"name": "Winners Investments o.c.p., a.s.", "country": "SK", "registers": ["mifid"], "sites": ["winnersinvestments.sk"], "related": ["winnersgroup.bg", "winnersgroup.sk"], "guard": ["winnersinvestments.sk"]},
+    {"name": "Trade Capital Markets (TCM) Ltd", "trade": "Trade.com", "country": "CY", "registers": ["mifid", "cysec"], "sites": ["trade.com", "tradecapitalmarkets.com", "heromarkets.com"], "related": [], "guard": ["tradecapitalmarkets.com"]}
   ],
   "partners": [
       {
           "site": "nexo.com",
+          "aliases": ["nexo.io"],
           "via": [
               "Tangany GmbH",
               "DLT Securities GmbH"
