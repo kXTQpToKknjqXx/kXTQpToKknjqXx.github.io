@@ -47,6 +47,10 @@
                 unknownText: "Проверяваме само платформи за инвестиции и криптоактиви. Банките и услугите за преводи и плащания обикновено не са в тези списъци.",
                 unknownNote: "Ако Ви предлагат да инвестирате чрез този сайт, не превеждайте пари, преди да проверите дружеството. Попитайте Комисията за финансов надзор (КФН) на безплатния телефон 0800 40 444. Списъкът ни не обхваща всички посредници от други държави в ЕС.",
                 unknownCrypto: "За криптоактиви: от 1 юли 2026 г. само лицензирани дружества могат да предлагат такива услуги в ЕС. Ако платформата не е в регистъра на ESMA, попитайте КФН, преди да я ползвате.",
+                notNotifiedTitle: "Лиценз в Кипър, без нотификация за България",
+                notNotifiedText: "Този сайт е на:",
+                notNotifiedNote: "Дружеството е лицензирано от кипърския регулатор CySEC, но не го открихме в списъка на КФН с чуждестранните посредници, заявили услуги в България.",
+                notNotifiedAsk: "Това не означава, че сайтът е измамен. Преди да инвестирате, попитайте КФН на безплатния телефон 0800 40 444 дали дружеството може да Ви предлага услуги.",
                 partnerTitle: "Работи чрез лицензирани дружества",
                 partnerText: "Самата платформа не е в регистрите, които проверяваме. Тя посочва, че услугите ѝ се предоставят от:",
                 partnerSource: "страницата на платформата",
@@ -120,6 +124,10 @@
                 unknownText: "We only check platforms for investments and crypto-assets. Banks and money transfer or payment services are usually not on these lists.",
                 unknownNote: "If you are offered an investment through this site, do not transfer money before you check the firm. Ask the Financial Supervision Commission (FSC) on 0800 40 444 (toll-free in Bulgaria). Our list does not cover all firms from other EU countries.",
                 unknownCrypto: "For crypto-assets: since 1 July 2026 only licensed firms may offer such services in the EU. If the platform is not in the ESMA register, ask the FSC before you use it.",
+                notNotifiedTitle: "Licensed in Cyprus, not notified for Bulgaria",
+                notNotifiedText: "This site belongs to:",
+                notNotifiedNote: "The firm is licensed by the Cypriot regulator CySEC, but we did not find it in the FSC's list of foreign firms notified to offer services in Bulgaria.",
+                notNotifiedAsk: "This does not mean the site is fraudulent. Before you invest, ask the FSC on 0800 40 444 (toll-free in Bulgaria) whether the firm may offer you services.",
                 partnerTitle: "Works through licensed firms",
                 partnerText: "The platform itself is not in the registers we check. It states that its services are provided by:",
                 partnerSource: "the platform's own page",
@@ -247,6 +255,7 @@
             regulator: { icon: AlertTriangle, box: 'border-orange-500 bg-orange-950/60', tint: 'text-orange-300' },
             licensed: { icon: ShieldCheck, box: 'border-emerald-400 bg-emerald-950/60', tint: 'text-emerald-300' },
             partner: { icon: HelpCircle, box: 'border-gdbop-blue bg-slate-800/80', tint: 'text-gdbop-blue' },
+            notNotified: { icon: HelpCircle, box: 'border-gdbop-blue bg-slate-800/80', tint: 'text-gdbop-blue' },
             unknown: { icon: HelpCircle, box: 'border-slate-400 bg-slate-800/80', tint: 'text-slate-200' },
         };
 
@@ -262,7 +271,7 @@
             ));
             const country = (code) => new Intl.DisplayNames([lang], { type: 'region' }).of(code);
             const firm = (e) => <><strong className="text-white">{e.name}</strong>{e.trade ? ` (${e.trade})` : ''}, {e.eik ? `${t.eik} ${e.eik}` : country(e.country)}</>;
-            const registers = entities.length ? [...new Set(entities.flatMap((e) => e.registers))] : Object.keys(licensed.sources);
+            const registers = status === 'notNotified' ? ['mifid', 'cysec'] : entities.length ? [...new Set(entities.flatMap((e) => e.registers))] : Object.keys(licensed.sources);
             const title = t[`${status}Title`];
             // A warning is [source, date]: one of the FSC's own, or a country's in the ESMA list.
             const fsc = warning && warning[0].startsWith('fsc');
@@ -304,6 +313,12 @@
                             <p>{t.unknownNote}</p>
                             <p>{t.unknownCrypto}</p>
                         </>}
+                        {status === 'notNotified' && <>
+                            <p>{t.notNotifiedText} {firm(entities[0])}.</p>
+                            <p>{t.notNotifiedNote}</p>
+                            <p>{t.notNotifiedAsk}</p>
+                            <p>{t.licensedNote}</p>
+                        </>}
                         {status === 'partner' && <>
                             <p>{t.partnerText}</p>
                             <ul className="space-y-2">{entities.map((e) => <li key={e.name}>{firm(e)}</li>)}</ul>
@@ -331,7 +346,7 @@
             const [checked, setChecked] = useState('');
             // Without all lists an answer could be wrong, so none is given.
             const ready = domains.length > 0 && licensed !== null && warnings !== null;
-            const result = useMemo(() => (ready && checked ? checkSite(checked, domains, licensed.entities, licensed.partners, warnings.sites) : null), [checked, domains, licensed, warnings, ready]);
+            const result = useMemo(() => (ready && checked ? checkSite(checked, domains, licensed.entities, licensed.partners, warnings.sites, licensed.notNotified) : null), [checked, domains, licensed, warnings, ready]);
 
             // How many licensed sites the check knows, by the kind of register they come from.
             const counts = useMemo(() => {

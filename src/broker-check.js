@@ -104,11 +104,14 @@ const resembles = (host, site) => {
 // have published it as having no right to offer investments or crypto-assets. A licence wins
 // over it, because some firms were licensed after the warning.
 
-// -> { status: 'fraud' | 'licensed' | 'regulator' | 'partner' | 'similar' | 'unknown', host, domain?, entities?, partner?, warning? }
+// `notNotified` are firms licensed in another EU country that are not in the FSC's list of
+// firms notified for Bulgaria.
+
+// -> { status: 'fraud' | 'licensed' | 'regulator' | 'partner' | 'notNotified' | 'similar' | 'unknown', host, domain?, entities?, partner?, warning? }
 //    { status: 'address' } when it is not a full address, or null for nothing to check.
 // A name alone is never answered: fraudsters use the names of real firms.
 // The fraud list always wins.
-export const checkSite = (input, fraudDomains, entities, partners = [], warnings = {}) => {
+export const checkSite = (input, fraudDomains, entities, partners = [], warnings = {}, notNotified = []) => {
     const host = parseHost(input);
     if (!host) return String(input).trim() ? { status: 'address' } : null;
     const fraud = fraudDomains.find((d) => within(host, d.toLowerCase()));
@@ -122,6 +125,8 @@ export const checkSite = (input, fraudDomains, entities, partners = [], warnings
     }
     const partner = partners.find((p) => [p.site, ...(p.aliases || [])].some((s) => within(host, s)));
     if (partner) return { status: 'partner', host, domain: partner.site, partner, entities: entities.filter((e) => partner.via.includes(e.name)) };
+    const abroad = notNotified.find((e) => e.sites.some((s) => within(host, s)));
+    if (abroad) return { status: 'notNotified', host, domain: abroad.sites.find((s) => within(host, s)), entities: [abroad] };
     if (entities.some((e) => e.related.some((r) => within(host, r)))) return { status: 'unknown', host };
     for (const entity of entities) {
         const domain = (entity.guard || (entity.eik ? entity.sites : [])).find((s) => resembles(host, s));
