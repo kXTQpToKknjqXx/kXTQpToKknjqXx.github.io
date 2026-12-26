@@ -5,7 +5,7 @@
             Lock, MailWarning, TrendingDown, ShieldAlert, Skull,
             ShieldCheck, Eye, RefreshCw, HardDrive, Smartphone,
             MessageCircle, CheckCircle, Video, Siren, MapPin, Facebook, Youtube, ExternalLink,
-            ArrowUp, Globe, TrendingUp, ArrowRight,
+            ArrowUp, Globe, ArrowRight,
             Briefcase, Heart, Users, FileBadge, Coins, Activity, Bug, ServerOff, Fingerprint, FolderLock, Search
         } from 'lucide-react';
 
@@ -45,7 +45,7 @@
                 offline: "ОФЛАЙН",
                 online: "ОНЛАЙН",
                 date: "ДАТА",
-                investment: "Инвестиционни измами",
+                investment: "Провери посредник",
                 backHome: "Към Начало",
                 phishingTitle: "Фишинг домейни",
                 phishingNav: "Фишинг",
@@ -94,7 +94,7 @@
                 offline: "OFFLINE",
                 online: "ONLINE",
                 date: "DATE",
-                investment: "Investment Fraud",
+                investment: "Check a broker",
                 backHome: "Back to Home",
                 phishingTitle: "PHISHING DOMAINS",
                 phishingNav: "Phishing",
@@ -422,7 +422,7 @@
                 { id: 'blog-feed', label: t.blog, icon: Facebook },
                 { id: 'threat-feed', label: t.threats, icon: Siren },
                 { id: 'phishing-feed', label: t.phishingNav, icon: ShieldAlert },
-                { id: 'investment-fraud.html', label: t.investment, icon: TrendingUp, isLink: true },
+                { id: 'investment-fraud.html#check', label: t.investment, icon: Search, isLink: true },
                 { id: 'contacts', label: t.contacts, icon: MapPin },
             ];
 

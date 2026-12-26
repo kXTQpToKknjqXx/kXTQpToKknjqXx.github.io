@@ -4,8 +4,9 @@
         import {
             Search, AlertTriangle, ChevronLeft, ChevronRight,
             ChevronsLeft, ChevronsRight, MapPin, Facebook, Youtube,
-            ShieldAlert, Siren, Globe, ArrowUp, ArrowLeft
+            ShieldAlert, Siren, Globe, ArrowUp, ArrowLeft, ShieldCheck, HelpCircle
         } from 'lucide-react';
+        import { checkSite, parseHost } from './broker-check.js';
 
         // --- CONSTANTS ---
         const TRANSLATIONS = {
@@ -15,7 +16,38 @@
                 directorate: "Дирекция Киберпрестъпност, ГДБОП-МВР",
                 address: 'град София, бул. "Александър Малинов", № 1, бариерата на 07 РУ-СДВР и ГДНП',
                 openMap: "Отвори адреса в навигацията",
-                searchPlaceholder: "Търсене по домейн (напр. avatrada, bitcon, fondex)...",
+                searchPlaceholder: "Адрес на сайт, напр. primer.com",
+                checkTitle: "Проверете сайта, преди да инвестирате",
+                checkHint: "Поставете адреса на платформата. Ще го сверим с измамните сайтове по-долу и с дружествата, които имат право да предлагат инвестиции и криптоактиви в България.",
+                checkButton: "Провери",
+                fraudTitle: "Измамна платформа",
+                fraudText: "Този сайт е в списъка на дирекция „Киберпрестъпност“ с платформи, използвани за измами. Не превеждайте пари и не давайте лични данни. Ако вече сте превели, свържете се веднага с банката си.",
+                fraudAction: "Подайте сигнал",
+                licensedTitle: "Сайт на лицензирано дружество",
+                licensedText: "Този сайт е на:",
+                licensedNote: "Уверете се, че адресът в браузъра Ви е точно този. Измамници се представят за лицензирани дружества по телефона и в чат приложения. Лицензът не означава, че инвестицията е без риск.",
+                licensedEu: "Някои марки работят и чрез дружества извън ЕС. Проверете дали договорът е точно с посоченото дружество.",
+                registerEsma: "регистър на ESMA за криптоактиви",
+                registerMifid: "уведомления от държави в ЕС до КФН",
+                registerCysec: "одобрени сайтове от кипърския регулатор CySEC",
+                registerBroker: "списък на КФН с инвестиционните посредници",
+                registerCrypto: "регистър на КФН за криптоактиви",
+                similarTitle: "Внимание, възможна имитация",
+                similarText: "Този адрес прилича на сайт на лицензирано дружество, но не е същият. Сайтът на дружеството е:",
+                similarNote: "Не въвеждайте данни и не превеждайте пари, преди да се свържете с дружеството чрез посочения по-горе сайт.",
+                unknownTitle: "Не открихме този сайт",
+                unknownText: "Проверяваме само платформи за инвестиции и криптоактиви. Банките и услугите за преводи и плащания обикновено не са в тези списъци.",
+                unknownNote: "Ако Ви предлагат да инвестирате чрез този сайт, не превеждайте пари, преди да проверите дружеството. Попитайте Комисията за финансов надзор (КФН) на безплатния телефон 0800 40 444. Списъкът ни не обхваща всички посредници от други държави в ЕС.",
+                partnerTitle: "Работи чрез лицензирани дружества",
+                partnerText: "Самата платформа не е в регистрите, които проверяваме. Тя посочва, че услугите ѝ се предоставят от:",
+                partnerSource: "страницата на платформата",
+                addressTitle: "Въведете целия адрес",
+                addressText: "Името не е достатъчно, защото измамниците ползват имена на истински дружества. Копирайте адреса от браузъра, например primer.com.",
+                eik: "ЕИК",
+                source: "Източник:",
+                asOf: "към",
+                checkFailed: "Проверката не работи в момента. Опитайте отново след малко.",
+                fraudListTitle: "Списък с измамни сайтове",
                 total: "общо",
                 found: "намерени",
                 noResults: "Няма намерени резултати",
@@ -44,7 +76,38 @@
                 directorate: "Cybercrime Directorate, GDCOC-MoI",
                 address: 'Sofia, 1 Alexander Malinov Blvd, barrier of 07 RU-SDVR and GDNP',
                 openMap: "Open address in navigation",
-                searchPlaceholder: "Search by domain (e.g. avatrada, bitcon, fondex)...",
+                searchPlaceholder: "Website address, e.g. example.com",
+                checkTitle: "Check the website before you invest",
+                checkHint: "Paste the platform's address. We compare it with the fraudulent sites below and with the firms allowed to offer investments and crypto-assets in Bulgaria.",
+                checkButton: "Check",
+                fraudTitle: "Fraudulent platform",
+                fraudText: "This site is on the Cybercrime Directorate's list of platforms used for fraud. Do not transfer money or share personal data. If you have already paid, contact your bank immediately.",
+                fraudAction: "Submit a report",
+                licensedTitle: "Website of a licensed firm",
+                licensedText: "This site belongs to:",
+                licensedNote: "Make sure the address in your browser is exactly this one. Fraudsters pose as licensed firms by phone and in chat apps. A licence does not mean the investment is free of risk.",
+                licensedEu: "Some brands also operate through companies outside the EU. Check that your contract is with exactly this firm.",
+                registerEsma: "ESMA register for crypto-assets",
+                registerMifid: "EU notifications to the FSC",
+                registerCysec: "domains approved by the Cypriot regulator CySEC",
+                registerBroker: "FSC list of investment firms",
+                registerCrypto: "FSC register for crypto-assets",
+                similarTitle: "Warning: possible imitation",
+                similarText: "This address looks like the website of a licensed firm, but it is not the same. The firm's website is:",
+                similarNote: "Do not enter data or transfer money before contacting the firm through the website shown above.",
+                unknownTitle: "We did not find this site",
+                unknownText: "We only check platforms for investments and crypto-assets. Banks and money transfer or payment services are usually not on these lists.",
+                unknownNote: "If you are offered an investment through this site, do not transfer money before you check the firm. Ask the Financial Supervision Commission (FSC) on 0800 40 444 (toll-free in Bulgaria). Our list does not cover all firms from other EU countries.",
+                partnerTitle: "Works through licensed firms",
+                partnerText: "The platform itself is not in the registers we check. It states that its services are provided by:",
+                partnerSource: "the platform's own page",
+                addressTitle: "Enter the full address",
+                addressText: "A name is not enough, because fraudsters use the names of real firms. Copy the address from your browser, for example example.com.",
+                eik: "UIC",
+                source: "Source:",
+                asOf: "as of",
+                checkFailed: "The check is not working at the moment. Please try again shortly.",
+                fraudListTitle: "List of fraudulent sites",
                 total: "total",
                 found: "found",
                 noResults: "No results found",
@@ -151,18 +214,95 @@
             );
         };
 
-        // 4. Domain Search & List
+        // 4a. Result of a check
+        const RESULT_STYLE = {
+            fraud: { icon: AlertTriangle, box: 'border-red-500 bg-red-950/70', tint: 'text-red-300' },
+            similar: { icon: AlertTriangle, box: 'border-amber-400 bg-amber-950/60', tint: 'text-amber-300' },
+            licensed: { icon: ShieldCheck, box: 'border-emerald-400 bg-emerald-950/60', tint: 'text-emerald-300' },
+            partner: { icon: HelpCircle, box: 'border-gdbop-blue bg-slate-800/80', tint: 'text-gdbop-blue' },
+            unknown: { icon: HelpCircle, box: 'border-slate-400 bg-slate-800/80', tint: 'text-slate-200' },
+        };
+
+        const CheckResult = ({ result, licensed, lang, t }) => {
+            const { status, host, domain, partner, entities = [] } = result;
+            const style = RESULT_STYLE[status] || RESULT_STYLE.unknown;
+            const date = licensed.checked.split('-').reverse().join('.');
+            const sources = (registers) => registers.filter((r) => licensed.sources[r]).map((r) => (
+                <a key={r} href={licensed.sources[r]} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">
+                    {t[`register${r[0].toUpperCase()}${r.slice(1)}`]}
+                </a>
+            ));
+            const country = (code) => new Intl.DisplayNames([lang], { type: 'region' }).of(code);
+            const firm = (e) => <><strong className="text-white">{e.name}</strong>{e.trade ? ` (${e.trade})` : ''}, {e.eik ? `${t.eik} ${e.eik}` : country(e.country)}</>;
+            const registers = entities.length ? [...new Set(entities.flatMap((e) => e.registers))] : Object.keys(licensed.sources);
+            const title = t[`${status}Title`];
+
+            return (
+                <div className={`mt-6 p-5 md:p-6 rounded-xl border-l-4 ${style.box} text-left`}>
+                    <div className={`flex items-start gap-3 ${style.tint}`}>
+                        <style.icon size={28} className="flex-shrink-0" />
+                        <div className="min-w-0">
+                            <h4 className="text-xl font-bold">{title}</h4>
+                            {host && <p className="font-mono text-white text-lg break-all">{host}</p>}
+                        </div>
+                    </div>
+                    <div className="mt-4 space-y-3 text-slate-200 text-base leading-relaxed max-w-3xl">
+                        {status === 'fraud' && <>
+                            <p>{t.fraudText}</p>
+                            <a href="https://report.cybercrime.bg" className="inline-block px-5 py-3 rounded-lg bg-red-600 hover:bg-red-500 text-white font-bold">{t.fraudAction}</a>
+                        </>}
+                        {status === 'licensed' && <>
+                            <p>{t.licensedText}</p>
+                            <ul className="space-y-2">{entities.map((e) => <li key={e.eik || e.name}>{firm(e)}</li>)}</ul>
+                            <p>{t.licensedNote}</p>
+                            {entities.some((e) => !e.eik) && <p>{t.licensedEu}</p>}
+                        </>}
+                        {status === 'similar' && <>
+                            <p>{t.similarText} <strong className="text-white font-mono inline-block max-w-full break-words">{domain}</strong> ({firm(entities[0])}).</p>
+                            <p>{t.similarNote}</p>
+                        </>}
+                        {status === 'unknown' && <>
+                            <p>{t.unknownText}</p>
+                            <p>{t.unknownNote}</p>
+                        </>}
+                        {status === 'partner' && <>
+                            <p>{t.partnerText}</p>
+                            <ul className="space-y-2">{entities.map((e) => <li key={e.name}>{firm(e)}</li>)}</ul>
+                            <p>{partner[lang]}</p>
+                            <p>{t.licensedNote}</p>
+                        </>}
+                        {status === 'address' && <p>{t.addressText}</p>}
+                        {status !== 'fraud' && status !== 'address' && (
+                            <p className="text-sm text-slate-300">
+                                {t.source} {partner && <><a href={partner.source} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">{t.partnerSource}</a>; </>}{sources(registers).reduce((a, b) => [a, '; ', b])} {t.asOf} {date}
+                            </p>
+                        )}
+                    </div>
+                </div>
+            );
+        };
+
+        // 4. Site check, and the searchable list of fraudulent domains
         const ITEMS_PER_PAGE = 30;
 
-        const DomainSearch = ({ lang, domains = [], loading }) => {
+        const DomainSearch = ({ lang, domains = [], licensed, loading }) => {
             const t = TRANSLATIONS[lang];
             const [searchQuery, setSearchQuery] = useState('');
             const [currentPage, setCurrentPage] = useState(1);
+            const [checked, setChecked] = useState('');
+            // Without both lists an answer could be wrong, so none is given.
+            const ready = domains.length > 0 && licensed !== null;
+            const result = useMemo(() => (ready && checked ? checkSite(checked, domains, licensed.entities, licensed.partners) : null), [checked, domains, licensed, ready]);
+
+            // The menu link ends in #check; the page is drawn after the browser looked for it.
+            useEffect(() => {
+                if (window.location.hash === '#check') document.getElementById('check')?.scrollIntoView();
+            }, []);
 
             const filteredDomains = useMemo(() => {
                 if (loading) return [];
                 if (!searchQuery.trim()) return domains;
-                const lowerQuery = searchQuery.toLowerCase();
+                const lowerQuery = (parseHost(searchQuery) || searchQuery.trim()).toLowerCase();
                 return domains.filter(domain => domain.toLowerCase().includes(lowerQuery));
             }, [searchQuery, domains, loading]);
 
@@ -233,29 +373,50 @@
             };
 
             return (
-                <section className="container mx-auto px-4 pb-12 z-10 relative flex-grow">
-                    {/* Search Bar */}
+                <section id="check" className="container mx-auto px-4 pb-12 z-10 relative flex-grow scroll-mt-24">
+                    {/* Site check */}
                     <div className="glass-panel p-6 rounded-xl mb-8">
-                        <div className="flex flex-col md:flex-row gap-4">
+                        <h3 className="text-2xl font-bold text-white mb-2"><label htmlFor="site">{t.checkTitle}</label></h3>
+                        <p id="site-hint" className="text-slate-300 mb-5 max-w-3xl">{t.checkHint}</p>
+                        <form onSubmit={(e) => { e.preventDefault(); setChecked(searchQuery.trim()); }} className="flex flex-col md:flex-row gap-4">
                             <div className="relative flex-grow group">
                                 <div className="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
                                     <Search className="h-5 w-5 text-gdbop-blue group-hover:text-white transition-colors" />
                                 </div>
                                 <input
+                                    id="site"
                                     type="text"
+                                    inputMode="url"
+                                    autoCapitalize="none"
+                                    autoCorrect="off"
+                                    spellCheck={false}
+                                    maxLength={300}
+                                    aria-describedby="site-hint"
                                     className="block w-full pl-12 pr-4 py-4 bg-slate-900/80 border border-slate-700 rounded-lg text-slate-100 placeholder-slate-500 focus:outline-none focus:border-gdbop-blue focus:ring-1 focus:ring-gdbop-blue transition-all"
                                     placeholder={t.searchPlaceholder}
                                     value={searchQuery}
-                                    onChange={(e) => setSearchQuery(e.target.value)}
+                                    onChange={(e) => { setSearchQuery(e.target.value); setChecked(''); }}
                                 />
                             </div>
-                            <div className="flex gap-4 items-center justify-center text-sm font-medium">
-                                <div className="px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg text-gdbop-blue whitespace-nowrap">
-                                    <span className="font-bold text-white">{loading ? '...' : domains.length}</span> {t.total}
-                                </div>
-                                <div className="px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg text-police-red whitespace-nowrap">
-                                    <span className="font-bold text-white">{loading ? '...' : filteredDomains.length}</span> {t.found}
-                                </div>
+                            <button type="submit" disabled={loading} className="px-8 py-4 rounded-lg bg-gdbop-blue hover:bg-white text-slate-900 font-bold transition-colors disabled:opacity-50">
+                                {t.checkButton}
+                            </button>
+                        </form>
+                        <div role="status">
+                            {result && <CheckResult result={result} licensed={licensed} lang={lang} t={t} />}
+                            {checked && !loading && !ready && <p className="mt-6 text-amber-300">{t.checkFailed}</p>}
+                        </div>
+                    </div>
+
+                    {/* List of fraudulent sites */}
+                    <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
+                        <h3 className="text-2xl font-bold text-white">{t.fraudListTitle}</h3>
+                        <div className="flex gap-4 text-sm font-medium">
+                            <div className="px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg text-gdbop-blue whitespace-nowrap">
+                                <span className="font-bold text-white">{loading ? '...' : domains.length}</span> {t.total}
+                            </div>
+                            <div className="px-4 py-3 bg-slate-900/50 border border-slate-700 rounded-lg text-red-400 whitespace-nowrap">
+                                <span className="font-bold text-white">{loading ? '...' : filteredDomains.length}</span> {t.found}
                             </div>
                         </div>
                     </div>
@@ -479,22 +640,23 @@
         const App = () => {
             const [lang, setLang] = useState('bg');
             const [domains, setDomains] = useState([]);
+            const [licensed, setLicensed] = useState(null);
             const [loading, setLoading] = useState(true);
 
             useEffect(() => {
-                const fetchDomains = async () => {
-                    try {
-                        const response = await fetch('data/investment-fraud-domains.json');
-                        if (!response.ok) throw new Error('Failed to fetch domains');
-                        const data = await response.json();
-                        setDomains(Array.isArray(data) ? data.filter((d) => typeof d === 'string') : []);
-                    } catch (err) {
-                        console.error('Error fetching domains:', err);
-                    } finally {
-                        setLoading(false);
-                    }
+                const load = async (path) => {
+                    const response = await fetch(path);
+                    if (!response.ok) throw new Error(`Failed to fetch ${path}`);
+                    return response.json();
                 };
-                fetchDomains();
+                const fraudList = load('data/investment-fraud-domains.json')
+                    .then((data) => setDomains(Array.isArray(data) ? data.filter((d) => typeof d === 'string') : []));
+                const licensedList = load('data/licensed-intermediaries.json')
+                    .then((data) => setLicensed(Array.isArray(data.entities) && data.entities.length && data.sources && data.checked ? data : null));
+                Promise.allSettled([fraudList, licensedList]).then((results) => {
+                    results.filter((r) => r.status === 'rejected').forEach((r) => console.error('Error loading a list:', r.reason));
+                    setLoading(false);
+                });
             }, []);
 
             return (
@@ -535,7 +697,7 @@
 
                     <Header lang={lang} />
                     <WarningSection lang={lang} />
-                    <DomainSearch lang={lang} domains={domains} loading={loading} />
+                    <DomainSearch lang={lang} domains={domains} licensed={licensed} loading={loading} />
                     <Footer lang={lang} />
                     <BackToTop />
                 </>
