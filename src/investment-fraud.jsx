@@ -56,6 +56,10 @@
                 source: "Източник:",
                 asOf: "към",
                 checkFailed: "Проверката не работи в момента. Опитайте отново след малко.",
+                countAll: "сайта на лицензирани дружества в проверката:",
+                countCrypto: "за криптоактиви и",
+                countInstruments: "за финансови инструменти",
+                countBoth: "от тях са и в двете групи",
                 fraudListTitle: "Списък с измамни сайтове",
                 total: "общо",
                 found: "намерени",
@@ -125,6 +129,10 @@
                 source: "Source:",
                 asOf: "as of",
                 checkFailed: "The check is not working at the moment. Please try again shortly.",
+                countAll: "websites of licensed firms in this check:",
+                countCrypto: "for crypto-assets and",
+                countInstruments: "for financial instruments",
+                countBoth: "of them are in both groups",
                 fraudListTitle: "List of fraudulent sites",
                 total: "total",
                 found: "found",
@@ -325,6 +333,16 @@
             const ready = domains.length > 0 && licensed !== null && warnings !== null;
             const result = useMemo(() => (ready && checked ? checkSite(checked, domains, licensed.entities, licensed.partners, warnings.sites) : null), [checked, domains, licensed, warnings, ready]);
 
+            // How many licensed sites the check knows, by the kind of register they come from.
+            const counts = useMemo(() => {
+                if (!licensed) return null;
+                const sites = (registers) => new Set(licensed.entities.filter((e) => e.registers.some((r) => registers.includes(r))).flatMap((e) => e.sites));
+                const crypto = sites(['crypto', 'esma']);
+                const instruments = sites(['broker', 'mifid', 'cysec']);
+                const all = new Set([...crypto, ...instruments]).size;
+                return { all, crypto: crypto.size, instruments: instruments.size, both: crypto.size + instruments.size - all };
+            }, [licensed]);
+
             // The menu link ends in #check; the page is drawn after the browser looked for it.
             useEffect(() => {
                 if (window.location.hash === '#check') document.getElementById('check')?.scrollIntoView();
@@ -433,6 +451,11 @@
                                 {t.checkButton}
                             </button>
                         </form>
+                        {counts && (
+                            <p className="mt-4 text-sm text-slate-300">
+                                <strong className="text-white">{counts.all}</strong> {t.countAll} <strong className="text-white">{counts.crypto}</strong> {t.countCrypto} <strong className="text-white">{counts.instruments}</strong> {t.countInstruments}{counts.both > 0 && ` (${counts.both} ${t.countBoth})`}
+                            </p>
+                        )}
                         <div role="status">
                             {result && <CheckResult result={result} licensed={licensed} warnings={warnings} lang={lang} t={t} />}
                             {checked && !loading && !ready && <p className="mt-6 text-amber-300">{t.checkFailed}</p>}
