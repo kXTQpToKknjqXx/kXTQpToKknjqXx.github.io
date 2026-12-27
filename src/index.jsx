@@ -45,7 +45,7 @@
                 offline: "ОФЛАЙН",
                 online: "ОНЛАЙН",
                 date: "ДАТА",
-                investment: "Провери посредник",
+                investment: "Провери платформа",
                 backHome: "Към Начало",
                 phishingTitle: "Фишинг домейни",
                 phishingNav: "Фишинг",
@@ -94,7 +94,7 @@
                 offline: "OFFLINE",
                 online: "ONLINE",
                 date: "DATE",
-                investment: "Check a broker",
+                investment: "Check a platform",
                 backHome: "Back to Home",
                 phishingTitle: "PHISHING DOMAINS",
                 phishingNav: "Phishing",
@@ -431,19 +431,19 @@
                     <div className="container mx-auto px-4 py-4 flex items-center justify-between">
                         {/* 1. Logo Section (Left) */}
                         {/* 1. Logo Section (Left) */}
-                        <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer w-auto lg:w-[220px]" onClick={() => scrollToSection('home')}>
+                        <div className="flex-shrink-0 flex items-center gap-2 cursor-pointer w-auto xl:w-[220px]" onClick={() => scrollToSection('home')}>
                             <ShieldCheck className="text-gdbop-blue" size={28} />
                             <span className="font-bold text-white tracking-wider hidden xl:block">CYBERCRIME.BG</span>
                         </div>
 
                         {/* 2. Navigation Items (Centered) - Desktop Only */}
-                        <div className="hidden lg:flex flex-1 justify-center items-center gap-0.5 xl:gap-1 px-1">
+                        <div className="hidden xl:flex flex-1 justify-center items-center gap-1 px-1">
                             {navItems.map((item) => (
                                 item.isLink ? (
                                     <a
                                         key={item.id}
                                         href={item.id}
-                                        className="px-1.5 py-2 text-[10px] xl:text-[11px] 2xl:text-xs font-bold text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all flex items-center gap-1 group whitespace-nowrap"
+                                        className="px-1.5 py-2 text-[11px] 2xl:text-xs font-bold text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all flex items-center gap-1 group whitespace-nowrap"
                                     >
                                         <item.icon size={13} className="text-police-red group-hover:scale-110 transition-transform" />
                                         {item.label}
@@ -452,7 +452,7 @@
                                     <button
                                         key={item.id}
                                         onClick={() => scrollToSection(item.id)}
-                                        className="px-1.5 py-2 text-[10px] xl:text-[11px] 2xl:text-xs font-bold text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all flex items-center gap-1 group whitespace-nowrap"
+                                        className="px-1.5 py-2 text-[11px] 2xl:text-xs font-bold text-slate-300 hover:text-white hover:bg-white/10 rounded-full transition-all flex items-center gap-1 group whitespace-nowrap"
                                     >
                                         <item.icon size={13} className="text-gdbop-blue group-hover:scale-110 transition-transform" />
                                         {item.label}
@@ -462,13 +462,13 @@
                         </div>
 
                         {/* 3. Controls Section (Right) - Desktop Only */}
-                        <div className="hidden lg:flex flex-shrink-0 items-center justify-end gap-3 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full">
+                        <div className="hidden xl:flex flex-shrink-0 items-center justify-end gap-3 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full">
                             {/* GDCOC Link */}
                             <a
                                 href="https://report.cybercrime.bg"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="report-cta text-[11px] xl:text-xs mr-1"
+                                className="report-cta text-xs mr-1"
                             >
                                 {t.reportCta}
                             </a>
@@ -484,7 +484,7 @@
                         </div>
 
                         {/* Mobile Menu Button (Hamburger) */}
-                        <div className="lg:hidden flex items-center gap-3 ml-auto min-w-0">
+                        <div className="xl:hidden flex items-center gap-3 ml-auto min-w-0">
                             {/* Mobile Controls Pill (GDCOC badge + Language) */}
                             <div className="flex items-center gap-2 px-3 py-1.5 bg-slate-900/80 backdrop-blur-md border border-slate-700/50 rounded-full min-w-0">
                                 <a
@@ -515,7 +515,7 @@
 
                     {/* Mobile Menu Dropdown */}
                     {isMenuOpen && (
-                        <div className="md:hidden absolute top-full left-0 w-full bg-slate-900/95 backdrop-blur-xl border-t border-slate-800 p-4 flex flex-col gap-2 shadow-2xl max-h-[85vh] overflow-y-auto">
+                        <div className="xl:hidden absolute top-full left-0 w-full bg-slate-900/95 backdrop-blur-xl border-t border-slate-800 p-4 flex flex-col gap-2 shadow-2xl max-h-[85vh] overflow-y-auto">
                             {navItems.map((item) => (
                                 item.isLink ? (
                                     <a
