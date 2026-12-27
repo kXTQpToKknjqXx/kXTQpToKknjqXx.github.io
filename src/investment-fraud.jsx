@@ -75,7 +75,6 @@
                 backHome: "Към Началото",
                 important: "Важно Съобщение",
                 warningText: "Списък на сайтове и домейни, за които дирекция Киберпрестъпност при ГДБОП-МВР е установила, че се използват за извършване на Инвестиционни измами! Ако Ви приканват или вече сте инвестирали средства в някои от тях, незабавно преустановете всякакви плащания и комуникация с измамниците и сигнализирайте полицията! Липсата на сайт в този списък не означава, че той не е измамен!",
-                warningText2: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Absence of a site on this list does not mean that it is not fraudulent!",
                 reportText: "Ако сте жертва или свидетел на киберпрестъпление, подайте сигнал в най-близкото районно полицейско управление или чрез",
                 reportFormLink: "формата за подаване на сигнал",
                 reportTo: "към дирекция",
@@ -151,8 +150,7 @@
                 backToHome: "Back to Home",
                 backHome: "Back to Home",
                 important: "Important Message",
-                warningText: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Square brackets added intentionally to prevent users from visiting bad website! Absence of a site on this list does not mean that it is not fraudulent!",
-                warningText2: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Square brackets added intentionally to prevent users from visiting bad website! Absence of a site on this list does not mean that it is not fraudulent!",
+                warningText: "List of sites and domains that Bulgarian Cybercrime Unit consider to be used to commit Investment Fraud and Scams! If you are urged or have already invested in any of them, immediately stop all payments and communication with scammers and report to police! Absence of a site on this list does not mean that it is not fraudulent!",
                 reportText: "If you are a victim or witness of a cybercrime, report it to the nearest district police station or through the",
                 reportFormLink: "online report form",
                 reportTo: "of the Directorate",
@@ -232,15 +230,9 @@
                             <h3 className="text-2xl font-bold text-white uppercase tracking-wider">{t.important}</h3>
                         </div>
 
-                        <div className="space-y-6 text-slate-200 text-lg leading-relaxed max-w-4xl">
+                        <div className="text-slate-200 text-lg leading-relaxed max-w-4xl">
                             <p>
                                 <span dangerouslySetInnerHTML={{ __html: t.warningText.replace('Списък на сайтове и домейни', '<strong class="text-gdbop-blue">Списък на сайтове и домейни</strong>').replace('Инвестиционни измами', '<strong class="text-red-400">Инвестиционни измами</strong>').replace('List of sites and domains', '<strong class="text-gdbop-blue">List of sites and domains</strong>').replace('Investment Fraud and Scams', '<strong class="text-red-400">Investment Fraud and Scams</strong>') }} />
-                            </p>
-
-                            <div className="h-px bg-gradient-to-r from-transparent via-slate-600 to-transparent w-2/3 mx-auto"></div>
-
-                            <p className="italic text-slate-400">
-                                {t.warningText2}
                             </p>
                         </div>
                     </div>
