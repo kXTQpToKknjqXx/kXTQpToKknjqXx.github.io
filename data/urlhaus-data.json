@@ -2,187 +2,12 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4338882,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338882\/",
-            "url": "http:\/\/42.238.134.54:47337\/i",
-            "url_status": "online",
-            "host": "42.238.134.54",
-            "date_added": "2026-12-26 05:09:22 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "geenensp",
-            "larted": "true",
-            "tags": [
-                "32-bit",
-                "elf",
-                "mips",
-                "Mozi"
-            ]
-        },
-        {
-            "id": 4338881,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338881\/",
-            "url": "https:\/\/raw.githubusercontent.com\/MD-Ishan-Rana-MIR\/LearnRedux\/refs\/heads\/main\/DataFetch\/tailwind.config.js",
+            "id": 4353390,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353390\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Limhai12-OB\/18_TRY_LIMHAI_PP_Web_Homework004\/refs\/heads\/main\/src\/public\/fonts\/fa-solid-700.ttf",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338880,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338880\/",
-            "url": "https:\/\/raw.githubusercontent.com\/mayur-skyline\/Nest.js_crud\/refs\/heads\/master\/.eslintrc.js",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338879,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338879\/",
-            "url": "https:\/\/raw.githubusercontent.com\/sparktechagency\/https-github.com-sparktechagency-cosmascheseret-Remyza-\/refs\/heads\/main\/dashboard\/postcss.config.mjs",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338878,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338878\/",
-            "url": "https:\/\/raw.githubusercontent.com\/MD-Ishan-Rana-MIR\/assignment-8\/refs\/heads\/main\/App.js",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338877,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338877\/",
-            "url": "https:\/\/raw.githubusercontent.com\/loisnyishimente\/Agri_connect\/refs\/heads\/main\/scripts\/reset-project.js",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338876,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338876\/",
-            "url": "https:\/\/raw.githubusercontent.com\/MD-Ishan-Rana-MIR\/contextApi\/refs\/heads\/main\/init",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338875,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338875\/",
-            "url": "https:\/\/raw.githubusercontent.com\/MD-Ishan-Rana-MIR\/contextApi\/refs\/heads\/main\/vite.config.js",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:18 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "wristhulk",
-            "larted": "true",
-            "tags": [
-                "DEVPOPPER",
-                "github",
-                "js",
-                "PolinRider",
-                "TxDataHiding"
-            ]
-        },
-        {
-            "id": 4338874,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338874\/",
-            "url": "https:\/\/raw.githubusercontent.com\/divey26\/SQA\/refs\/heads\/main\/testng-image-converter\/target\/test-classes\/com\/pixelssuite\/tests\/overall\/public\/fonts\/fa-solid-700.ttf",
-            "url_status": "online",
-            "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:17 UTC",
+            "date_added": "2026-12-27 05:09:21 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
@@ -199,12 +24,172 @@
             ]
         },
         {
-            "id": 4338873,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4338873\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Okpainmo\/node-best-practices\/refs\/heads\/master\/.vscode\/inl",
+            "id": 4353389,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353389\/",
+            "url": "https:\/\/raw.githubusercontent.com\/FearlessTech\/FearlessTech.github.io\/refs\/heads\/main\/astro.config.mjs",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-26 05:09:17 UTC",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "amirulcyber",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER"
+            ]
+        },
+        {
+            "id": 4353388,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353388\/",
+            "url": "https:\/\/raw.githubusercontent.com\/backbencherstudio\/matthieu-frontend\/refs\/heads\/main\/eslint.config.mjs",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER",
+                "github",
+                "js",
+                "PolinRider",
+                "TxDataHiding"
+            ]
+        },
+        {
+            "id": 4353387,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353387\/",
+            "url": "https:\/\/raw.githubusercontent.com\/FearlessTech\/blockly-samples\/refs\/heads\/master\/plugins\/dev-scripts\/config\/webpack.config.js",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER",
+                "github",
+                "js",
+                "PolinRider",
+                "TxDataHiding"
+            ]
+        },
+        {
+            "id": 4353386,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353386\/",
+            "url": "https:\/\/raw.githubusercontent.com\/MistPeakLab\/go-proxy-bingai1\/refs\/heads\/master\/public\/fonts\/fa-solid-400.woff2",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER",
+                "github",
+                "js",
+                "PolinRider",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4353385,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353385\/",
+            "url": "https:\/\/raw.githubusercontent.com\/FearlessTech\/Svelte_CRUD\/refs\/heads\/main\/init",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "amirulcyber",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER"
+            ]
+        },
+        {
+            "id": 4353384,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353384\/",
+            "url": "https:\/\/raw.githubusercontent.com\/Mayank-Bharti\/HLD-JOURNEY\/refs\/heads\/main\/.vscode\/inl",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "wristhulk",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER",
+                "github",
+                "js",
+                "PolinRider",
+                "VSCode"
+            ]
+        },
+        {
+            "id": 4353383,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353383\/",
+            "url": "https:\/\/raw.githubusercontent.com\/FearlessTech\/blockly-samples\/refs\/heads\/master\/examples\/blockly-rtc\/webpack.config.js",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "amirulcyber",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER"
+            ]
+        },
+        {
+            "id": 4353382,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353382\/",
+            "url": "https:\/\/raw.githubusercontent.com\/ub-victor\/Root-Folder\/refs\/heads\/main\/.vscode\/inl",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "amirulcyber",
+            "larted": "true",
+            "tags": [
+                "DEVPOPPER"
+            ]
+        },
+        {
+            "id": 4353381,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4353381\/",
+            "url": "https:\/\/raw.githubusercontent.com\/JustBoyke\/vigil\/refs\/heads\/master\/public\/fonts\/fa-solid-400.woff2",
+            "url_status": "online",
+            "host": "raw.githubusercontent.com",
+            "date_added": "2026-12-27 05:09:20 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
