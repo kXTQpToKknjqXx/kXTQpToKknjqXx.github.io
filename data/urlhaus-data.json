@@ -2,19 +2,19 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4383057,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383057\/",
-            "url": "https:\/\/raw.githubusercontent.com\/infotechbrains-dev\/plane-clone\/refs\/heads\/preview\/apps\/live\/init",
+            "id": 4397410,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397410\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/server\/indexer\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:17 UTC",
+            "date_added": "2026-12-30 05:43:33 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -24,19 +24,19 @@
             ]
         },
         {
-            "id": 4383056,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383056\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/plugins\/telegram-resources\/init",
+            "id": 4397409,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397409\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/packages\/api-client\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:14 UTC",
+            "date_added": "2026-12-30 05:43:32 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -46,19 +46,19 @@
             ]
         },
         {
-            "id": 4383055,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383055\/",
-            "url": "https:\/\/raw.githubusercontent.com\/infotechbrains-dev\/plane-clone\/refs\/heads\/preview\/apps\/admin\/init",
+            "id": 4397408,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397408\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/plugins\/telegram-resources\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:14 UTC",
+            "date_added": "2026-12-30 05:43:32 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -68,19 +68,19 @@
             ]
         },
         {
-            "id": 4383054,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383054\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/plugins\/training-resources\/init",
+            "id": 4397407,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397407\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/tutorial\/refs\/heads\/master\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:14 UTC",
+            "date_added": "2026-12-30 05:43:32 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -90,19 +90,19 @@
             ]
         },
         {
-            "id": 4383053,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383053\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/plugins\/gmail-resources\/init",
+            "id": 4397406,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397406\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/models\/contact\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:14 UTC",
+            "date_added": "2026-12-30 05:43:32 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -112,19 +112,19 @@
             ]
         },
         {
-            "id": 4383052,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383052\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/packages\/importer\/init",
+            "id": 4397405,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397405\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/02-Redux-typescript\/refs\/heads\/master\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:14 UTC",
+            "date_added": "2026-12-30 05:43:32 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -134,19 +134,19 @@
             ]
         },
         {
-            "id": 4383051,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383051\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/packages\/measurements-otlp\/init",
+            "id": 4397404,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397404\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/plugins\/gmail-resources\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:13 UTC",
+            "date_added": "2026-12-30 05:43:32 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -156,19 +156,19 @@
             ]
         },
         {
-            "id": 4383050,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383050\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/server\/front\/init",
+            "id": 4397403,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397403\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/mcp-server-typescript\/refs\/heads\/main\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:13 UTC",
+            "date_added": "2026-12-30 05:43:31 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -178,19 +178,19 @@
             ]
         },
         {
-            "id": 4383049,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383049\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/plugins\/notification-resources\/init",
+            "id": 4397402,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397402\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/plugins\/bitrix-resources\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:13 UTC",
+            "date_added": "2026-12-30 05:43:31 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
@@ -200,19 +200,19 @@
             ]
         },
         {
-            "id": 4383048,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4383048\/",
-            "url": "https:\/\/raw.githubusercontent.com\/Nayem707\/platform\/refs\/heads\/develop\/models\/training\/init",
+            "id": 4397401,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4397401\/",
+            "url": "https:\/\/raw.githubusercontent.com\/nayem490\/platform\/refs\/heads\/develop\/services\/github\/model-github\/init",
             "url_status": "online",
             "host": "raw.githubusercontent.com",
-            "date_added": "2026-12-29 06:37:12 UTC",
+            "date_added": "2026-12-30 05:43:31 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "wristhulk",
-            "larted": "true",
+            "larted": "false",
             "tags": [
                 "DEVPOPPER",
                 "github",
