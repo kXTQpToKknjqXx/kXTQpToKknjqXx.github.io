@@ -2,70 +2,34 @@
     "query_status": "ok",
     "urls": [
         {
-            "id": 4413380,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413380\/",
-            "url": "http:\/\/60.19.219.179:41121\/bin.sh",
+            "id": 4417075,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417075\/",
+            "url": "http:\/\/188.56.41.30:52332\/.i",
             "url_status": "online",
-            "host": "60.19.219.179",
-            "date_added": "2027-01-01 06:06:12 UTC",
+            "host": "188.56.41.30",
+            "date_added": "2027-01-02 05:33:13 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
-            "reporter": "geenensp",
+            "reporter": "ishmaildev",
             "larted": "true",
             "tags": [
-                "32-bit",
+                "arm",
                 "elf",
-                "mips",
-                "Mozi"
+                "hajime",
+                "honeypot",
+                "telnet"
             ]
         },
         {
-            "id": 4413379,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413379\/",
-            "url": "http:\/\/130.78.184.210\/bins\/phantom.x86",
+            "id": 4417074,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417074\/",
+            "url": "http:\/\/183.151.49.168:53683\/i",
             "url_status": "online",
-            "host": "130.78.184.210",
-            "date_added": "2027-01-01 05:52:13 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "NDA0E",
-            "larted": "true",
-            "tags": [
-                "32-bit",
-                "elf",
-                "mirai",
-                "x86"
-            ]
-        },
-        {
-            "id": 4413378,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413378\/",
-            "url": "http:\/\/123.188.80.112:55142\/i",
-            "url_status": "offline",
-            "host": "123.188.80.112",
-            "date_added": "2027-01-01 05:47:30 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "false",
-            "tags": null
-        },
-        {
-            "id": 4413377,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413377\/",
-            "url": "http:\/\/39.61.46.143:40113\/i",
-            "url_status": "online",
-            "host": "39.61.46.143",
-            "date_added": "2027-01-01 05:47:09 UTC",
+            "host": "183.151.49.168",
+            "date_added": "2027-01-02 05:32:15 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
@@ -78,82 +42,12 @@
             ]
         },
         {
-            "id": 4413376,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413376\/",
-            "url": "http:\/\/115.55.219.64:60516\/i",
+            "id": 4417073,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417073\/",
+            "url": "http:\/\/175.30.91.101:52734\/i",
             "url_status": "online",
-            "host": "115.55.219.64",
-            "date_added": "2027-01-01 05:47:06 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": [
-                "Mozi"
-            ]
-        },
-        {
-            "id": 4413375,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413375\/",
-            "url": "http:\/\/116.140.73.143:48029\/bin.sh",
-            "url_status": "online",
-            "host": "116.140.73.143",
-            "date_added": "2027-01-01 05:47:05 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": null
-        },
-        {
-            "id": 4413374,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413374\/",
-            "url": "http:\/\/105.187.42.134:40361\/bin.sh",
-            "url_status": "online",
-            "host": "105.187.42.134",
-            "date_added": "2027-01-01 05:46:06 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": [
-                "Mozi"
-            ]
-        },
-        {
-            "id": 4413373,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413373\/",
-            "url": "http:\/\/105.186.235.106:46945\/bin.sh",
-            "url_status": "online",
-            "host": "105.186.235.106",
-            "date_added": "2027-01-01 05:46:06 UTC",
-            "threat": "malware_download",
-            "blacklists": {
-                "spamhaus_dbl": "not listed",
-                "surbl": "not listed"
-            },
-            "reporter": "adliwahid",
-            "larted": "true",
-            "tags": [
-                "Mozi"
-            ]
-        },
-        {
-            "id": 4413372,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413372\/",
-            "url": "http:\/\/115.207.98.255:60670\/bin.sh",
-            "url_status": "online",
-            "host": "115.207.98.255",
-            "date_added": "2027-01-01 05:40:13 UTC",
+            "host": "175.30.91.101",
+            "date_added": "2027-01-02 05:29:14 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
@@ -169,18 +63,145 @@
             ]
         },
         {
-            "id": 4413371,
-            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4413371\/",
-            "url": "http:\/\/222.137.145.189:40438\/i",
+            "id": 4417072,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417072\/",
+            "url": "http:\/\/101.21.20.102:36102\/i",
             "url_status": "online",
-            "host": "222.137.145.189",
-            "date_added": "2027-01-01 05:32:06 UTC",
+            "host": "101.21.20.102",
+            "date_added": "2027-01-02 05:20:15 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "NDA0E",
+            "larted": "true",
+            "tags": [
+                "32-bit",
+                "arm",
+                "elf",
+                "Mozi"
+            ]
+        },
+        {
+            "id": 4417071,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417071\/",
+            "url": "http:\/\/46.42.86.116:64586\/.i",
+            "url_status": "online",
+            "host": "46.42.86.116",
+            "date_added": "2027-01-02 05:18:14 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "ishmaildev",
+            "larted": "true",
+            "tags": [
+                "arm",
+                "elf",
+                "hajime",
+                "honeypot",
+                "telnet"
+            ]
+        },
+        {
+            "id": 4417070,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417070\/",
+            "url": "http:\/\/41.74.122.104:23264\/.i",
+            "url_status": "online",
+            "host": "41.74.122.104",
+            "date_added": "2027-01-02 05:18:13 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "ishmaildev",
+            "larted": "true",
+            "tags": [
+                "arm",
+                "elf",
+                "hajime",
+                "honeypot",
+                "telnet"
+            ]
+        },
+        {
+            "id": 4417069,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417069\/",
+            "url": "http:\/\/46.184.163.150:1408\/.i",
+            "url_status": "online",
+            "host": "46.184.163.150",
+            "date_added": "2027-01-02 05:18:13 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "ishmaildev",
+            "larted": "true",
+            "tags": [
+                "arm",
+                "elf",
+                "hajime",
+                "honeypot",
+                "telnet"
+            ]
+        },
+        {
+            "id": 4417068,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417068\/",
+            "url": "http:\/\/154.23.28.149:62392\/.i",
+            "url_status": "online",
+            "host": "154.23.28.149",
+            "date_added": "2027-01-02 05:18:13 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "ishmaildev",
+            "larted": "true",
+            "tags": [
+                "arm",
+                "elf",
+                "hajime",
+                "honeypot",
+                "telnet"
+            ]
+        },
+        {
+            "id": 4417067,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417067\/",
+            "url": "http:\/\/222.137.238.100:50686\/bin.sh",
+            "url_status": "online",
+            "host": "222.137.238.100",
+            "date_added": "2027-01-02 05:16:07 UTC",
             "threat": "malware_download",
             "blacklists": {
                 "spamhaus_dbl": "not listed",
                 "surbl": "not listed"
             },
             "reporter": "adliwahid",
+            "larted": "true",
+            "tags": [
+                "Mozi"
+            ]
+        },
+        {
+            "id": 4417066,
+            "urlhaus_reference": "https:\/\/urlhaus.abuse.ch\/url\/4417066\/",
+            "url": "http:\/\/222.142.210.124:46605\/Mozi.6",
+            "url_status": "online",
+            "host": "222.142.210.124",
+            "date_added": "2027-01-02 05:11:06 UTC",
+            "threat": "malware_download",
+            "blacklists": {
+                "spamhaus_dbl": "not listed",
+                "surbl": "not listed"
+            },
+            "reporter": "kistensteinabuse",
             "larted": "true",
             "tags": [
                 "Mozi"
